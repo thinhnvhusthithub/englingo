@@ -1,0 +1,2026 @@
+{
+  "title": "Tiếng Anh chuyên ngành Công nghệ thông tin",
+  "level": "C1",
+  "description": "Khoá học ngắn, tăng dần độ khó giúp sinh viên CNTT nắm vững thuật ngữ về máy tính, phần cứng, phần mềm, bộ nhớ, đĩa, máy in và thiết bị đầu cuối theo giáo trình Học viện Bưu chính Viễn thông.",
+  "units": [
+    {
+      "title": "The Computer",
+      "description": "Làm quen với các khái niệm nền tảng: máy tính, dữ liệu, các phép toán và khả năng ra quyết định.",
+      "lessons": [
+        {
+          "title": "Computer Basics",
+          "goal": "Gọi tên và mô tả các thành phần cơ bản cấu tạo nên một chiếc máy tính.",
+          "tipVi": "Danh từ component và device đều đếm được nên cần mạo từ a/an hoặc dạng số nhiều. Từ capability có trọng âm rơi vào âm tiết thứ ba: /ˌkeɪpəˈbɪləti/.",
+          "vocabulary": [
+            {
+              "word": "computer",
+              "ipa": "/kəmˈpjuːtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy tính",
+              "example": "A computer is a machine that can process data.",
+              "exampleVi": "Máy tính là một cỗ máy có thể xử lý dữ liệu."
+            },
+            {
+              "word": "circuit",
+              "ipa": "/ˈsɜːrkɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mạch điện",
+              "example": "Every circuit contains many tiny switches.",
+              "exampleVi": "Mỗi mạch điện chứa nhiều công tắc nhỏ bé."
+            },
+            {
+              "word": "component",
+              "ipa": "/kəmˈpoʊnənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thành phần, linh kiện",
+              "example": "The processor is the central component of the system.",
+              "exampleVi": "Bộ xử lý là thành phần trung tâm của hệ thống."
+            },
+            {
+              "word": "capability",
+              "ipa": "/ˌkeɪpəˈbɪləti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khả năng",
+              "example": "Every computer has the capability to store information.",
+              "exampleVi": "Mọi máy tính đều có khả năng lưu trữ thông tin."
+            },
+            {
+              "word": "intricate",
+              "ipa": "/ˈɪntrɪkət/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "phức tạp, tinh vi",
+              "example": "A computer has an intricate network of circuits.",
+              "exampleVi": "Máy tính có một mạng lưới mạch điện phức tạp."
+            },
+            {
+              "word": "device",
+              "ipa": "/dɪˈvaɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thiết bị",
+              "example": "This device accepts information from the user.",
+              "exampleVi": "Thiết bị này nhận thông tin từ người dùng."
+            },
+            {
+              "word": "electronic",
+              "ipa": "/ɪˌlekˈtrɑːnɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "điện tử",
+              "example": "Computers are made of millions of electronic parts.",
+              "exampleVi": "Máy tính được tạo nên từ hàng triệu bộ phận điện tử."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A computer is a machine that processes information.",
+              "vi": "Máy tính là một cỗ máy xử lý thông tin."
+            },
+            {
+              "en": "Each circuit contains many tiny electronic switches.",
+              "vi": "Mỗi mạch điện chứa nhiều công tắc điện tử nhỏ bé."
+            },
+            {
+              "en": "Every component must work together with the others.",
+              "vi": "Mỗi thành phần phải hoạt động cùng với các thành phần khác."
+            },
+            {
+              "en": "This device has an intricate network of circuits.",
+              "vi": "Thiết bị này có một mạng lưới mạch điện phức tạp."
+            }
+          ]
+        },
+        {
+          "title": "Data and Information",
+          "goal": "Hiểu quy trình đầu vào, xử lý, đầu ra và cách máy tính lưu thông tin.",
+          "tipVi": "Input và output vừa là danh từ vừa là động từ. Trọng âm của hai danh từ này rơi vào âm đầu: /ˈɪnpʊt/, /ˈaʊtpʊt/.",
+          "vocabulary": [
+            {
+              "word": "data",
+              "ipa": "/ˈdeɪtə/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dữ liệu",
+              "example": "The program needs data to solve the problem.",
+              "exampleVi": "Chương trình cần dữ liệu để giải quyết vấn đề."
+            },
+            {
+              "word": "input",
+              "ipa": "/ˈɪnpʊt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đầu vào, dữ liệu nhập vào",
+              "example": "The input is something put into the system.",
+              "exampleVi": "Đầu vào là thứ được đưa vào hệ thống."
+            },
+            {
+              "word": "output",
+              "ipa": "/ˈaʊtpʊt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đầu ra, kết quả xuất ra",
+              "example": "The output is shown on the screen.",
+              "exampleVi": "Kết quả đầu ra được hiển thị trên màn hình."
+            },
+            {
+              "word": "instruction",
+              "ipa": "/ɪnˈstrʌkʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chỉ thị, lệnh chỉ dẫn",
+              "example": "Each instruction tells the computer what to do.",
+              "exampleVi": "Mỗi chỉ thị cho máy tính biết cần làm gì."
+            },
+            {
+              "word": "memory",
+              "ipa": "/ˈmeməri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ nhớ",
+              "example": "The program is kept inside the memory.",
+              "exampleVi": "Chương trình được giữ bên trong bộ nhớ."
+            },
+            {
+              "word": "process",
+              "ipa": "/ˈprɑːses/",
+              "partOfSpeech": "v.",
+              "meaningVi": "xử lý",
+              "example": "A computer can process thousands of numbers instantly.",
+              "exampleVi": "Máy tính có thể xử lý hàng nghìn con số ngay lập tức."
+            },
+            {
+              "word": "store",
+              "ipa": "/stɔːr/",
+              "partOfSpeech": "v.",
+              "meaningVi": "lưu trữ",
+              "example": "Disks can store large amounts of information.",
+              "exampleVi": "Đĩa có thể lưu trữ lượng lớn thông tin."
+            },
+            {
+              "word": "signal",
+              "ipa": "/ˈsɪɡnəl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tín hiệu",
+              "example": "An electric signal turns the switch on.",
+              "exampleVi": "Một tín hiệu điện làm công tắc bật lên."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The computer accepts data and processes it quickly.",
+              "vi": "Máy tính nhận dữ liệu và xử lý nó rất nhanh."
+            },
+            {
+              "en": "Input goes in and output comes out.",
+              "vi": "Đầu vào đi vào còn đầu ra đi ra."
+            },
+            {
+              "en": "Each instruction is kept in the computer memory.",
+              "vi": "Mỗi chỉ thị được giữ trong bộ nhớ máy tính."
+            },
+            {
+              "en": "The machine can store every signal it receives.",
+              "vi": "Cỗ máy có thể lưu trữ mọi tín hiệu mà nó nhận được."
+            },
+            {
+              "en": "We must give the machine the right data.",
+              "vi": "Chúng ta phải cung cấp đúng dữ liệu cho máy."
+            }
+          ]
+        },
+        {
+          "title": "Operations and Decisions",
+          "goal": "Dùng thuật ngữ về các phép toán số học và khả năng ra quyết định của máy tính.",
+          "tipVi": "Các danh từ kết thúc bằng -tion có trọng âm đứng ngay trước hậu tố, ví dụ addition /əˈdɪʃn/ và decision /dɪˈsɪʒn/. Hãy luyện đọc thành nhóm để nhớ quy tắc này.",
+          "vocabulary": [
+            {
+              "word": "arithmetic",
+              "ipa": "/əˈrɪθmətɪk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "số học",
+              "example": "Computers have circuits for performing arithmetic.",
+              "exampleVi": "Máy tính có các mạch để thực hiện số học."
+            },
+            {
+              "word": "addition",
+              "ipa": "/əˈdɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phép cộng",
+              "example": "Addition is the simplest arithmetic operation.",
+              "exampleVi": "Phép cộng là phép toán số học đơn giản nhất."
+            },
+            {
+              "word": "subtraction",
+              "ipa": "/səbˈtrækʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phép trừ",
+              "example": "The circuit performs subtraction in a fraction of a second.",
+              "exampleVi": "Mạch thực hiện phép trừ trong một phần nhỏ của giây."
+            },
+            {
+              "word": "multiplication",
+              "ipa": "/ˌmʌltɪplɪˈkeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phép nhân",
+              "example": "Multiplication is faster on a modern processor.",
+              "exampleVi": "Phép nhân nhanh hơn trên bộ xử lý hiện đại."
+            },
+            {
+              "word": "division",
+              "ipa": "/dɪˈvɪʒn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phép chia",
+              "example": "Division takes longer than addition on this machine.",
+              "exampleVi": "Phép chia mất nhiều thời gian hơn phép cộng trên máy này."
+            },
+            {
+              "word": "exponentiation",
+              "ipa": "/ˌekspoʊnenʃiˈeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phép lũy thừa",
+              "example": "Exponentiation is also an arithmetic operation.",
+              "exampleVi": "Lũy thừa cũng là một phép toán số học."
+            },
+            {
+              "word": "decision",
+              "ipa": "/dɪˈsɪʒn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "quyết định",
+              "example": "A computer can make thousands of decisions without getting tired.",
+              "exampleVi": "Máy tính có thể đưa ra hàng nghìn quyết định mà không mệt."
+            },
+            {
+              "word": "logical",
+              "ipa": "/ˈlɑːdʒɪkl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về logic",
+              "example": "The unit also performs logical operations such as comparing.",
+              "exampleVi": "Bộ phận này cũng thực hiện các phép toán logic như so sánh."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The computer can add, subtract, multiply and divide.",
+              "vi": "Máy tính có thể cộng, trừ, nhân và chia."
+            },
+            {
+              "en": "It can decide if one number is greater.",
+              "vi": "Nó có thể quyết định liệu một số có lớn hơn không."
+            },
+            {
+              "en": "Two numbers are either equal or not equal.",
+              "vi": "Hai số hoặc bằng nhau hoặc không bằng nhau."
+            },
+            {
+              "en": "A machine cannot judge who is the richest person.",
+              "vi": "Máy không thể phán đoán ai là người giàu nhất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "History of the Computer",
+      "description": "Điểm lại các công cụ tính toán sơ khai và những thế hệ máy tính đầu tiên.",
+      "lessons": [
+        {
+          "title": "Early Calculating Tools",
+          "goal": "Nói về các công cụ tính toán thời kỳ đầu và những nhà phát minh nổi tiếng.",
+          "tipVi": "Hậu tố -ian chỉ người, như mathematician (nhà toán học). Từ này nhấn âm ở âm tiết thứ ba: /ˌmæθəməˈtɪʃn/.",
+          "vocabulary": [
+            {
+              "word": "abacus",
+              "ipa": "/ˈæbəkəs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bàn tính",
+              "example": "The abacus is still used in some parts of the world.",
+              "exampleVi": "Bàn tính vẫn còn được dùng ở một số nơi trên thế giới."
+            },
+            {
+              "word": "calculation",
+              "ipa": "/ˌkælkjuˈleɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự tính toán",
+              "example": "Early machines made calculation much easier.",
+              "exampleVi": "Các máy đời đầu làm cho việc tính toán dễ hơn nhiều."
+            },
+            {
+              "word": "mathematician",
+              "ipa": "/ˌmæθəməˈtɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhà toán học",
+              "example": "Every mathematician uses logarithm tables today.",
+              "exampleVi": "Mọi nhà toán học ngày nay đều dùng bảng logarit."
+            },
+            {
+              "word": "devise",
+              "ipa": "/dɪˈvaɪz/",
+              "partOfSpeech": "v.",
+              "meaningVi": "phát minh, nghĩ ra",
+              "example": "Napier tried to devise a mechanical way of multiplying.",
+              "exampleVi": "Napier cố nghĩ ra một cách nhân bằng cơ khí."
+            },
+            {
+              "word": "invention",
+              "ipa": "/ɪnˈvenʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phát minh",
+              "example": "The invention of the computer changed our lives.",
+              "exampleVi": "Phát minh ra máy tính đã thay đổi cuộc sống chúng ta."
+            },
+            {
+              "word": "experiment",
+              "ipa": "/ɪkˈsperɪmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cuộc thí nghiệm",
+              "example": "The first calculating machine came from an experiment.",
+              "exampleVi": "Máy tính toán thực sự đầu tiên ra đời từ một cuộc thí nghiệm."
+            },
+            {
+              "word": "analog",
+              "ipa": "/ˈænəlɔːɡ/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tương tự (analog)",
+              "example": "Bush built the first analog computer in 1930.",
+              "exampleVi": "Bush đã chế tạo máy tính tương tự đầu tiên vào năm 1930."
+            },
+            {
+              "word": "digital",
+              "ipa": "/ˈdɪdʒɪtl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về số (digital)",
+              "example": "Mark I was the first digital computer.",
+              "exampleVi": "Mark I là máy tính số đầu tiên."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "People used the abacus for many centuries.",
+              "vi": "Con người đã dùng bàn tính trong nhiều thế kỷ."
+            },
+            {
+              "en": "A mathematician devised a faster way to multiply.",
+              "vi": "Một nhà toán học đã nghĩ ra cách nhân nhanh hơn."
+            },
+            {
+              "en": "Babbage's invention was the basis for modern computers.",
+              "vi": "Phát minh của Babbage là nền tảng cho máy tính hiện đại."
+            },
+            {
+              "en": "The analog computer was used to aim guns.",
+              "vi": "Máy tính tương tự được dùng để nhắm súng."
+            },
+            {
+              "en": "A digital machine can handle long lists of problems.",
+              "vi": "Máy số có thể xử lý những danh sách bài toán dài."
+            }
+          ]
+        },
+        {
+          "title": "Generations of Computers",
+          "goal": "Mô tả sự phát triển qua từng thế hệ máy tính từ bóng chân không đến mạch tích hợp.",
+          "tipVi": "Dùng so sánh hơn khi nói về các thế hệ, ví dụ smaller, faster, more dependable than. Từ predecessor đọc nhấn âm đầu: /ˈpredəsesər/.",
+          "vocabulary": [
+            {
+              "word": "vacuum tube",
+              "ipa": "/ˈvækjuːm tuːb/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bóng chân không",
+              "example": "ENIAC was built using each vacuum tube as a switch.",
+              "exampleVi": "ENIAC được chế tạo bằng cách dùng mỗi bóng chân không làm một công tắc."
+            },
+            {
+              "word": "transistor",
+              "ipa": "/trænˈzɪstər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bóng bán dẫn",
+              "example": "A transistor replaced the vacuum tube in the second generation.",
+              "exampleVi": "Bóng bán dẫn thay thế bóng chân không ở thế hệ thứ hai."
+            },
+            {
+              "word": "generation",
+              "ipa": "/ˌdʒenəˈreɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thế hệ",
+              "example": "The third generation appeared on the market in 1965.",
+              "exampleVi": "Thế hệ thứ ba xuất hiện trên thị trường vào năm 1965."
+            },
+            {
+              "word": "predecessor",
+              "ipa": "/ˈpredəsesər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "người hoặc vật tiền nhiệm",
+              "example": "This model is ten times faster than its predecessor.",
+              "exampleVi": "Mẫu này nhanh gấp mười lần so với mẫu tiền nhiệm."
+            },
+            {
+              "word": "dependable",
+              "ipa": "/dɪˈpendəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "đáng tin cậy",
+              "example": "Second-generation machines were smaller and more dependable.",
+              "exampleVi": "Máy thế hệ thứ hai nhỏ hơn và đáng tin cậy hơn."
+            },
+            {
+              "word": "etch",
+              "ipa": "/etʃ/",
+              "partOfSpeech": "v.",
+              "meaningVi": "khắc axit",
+              "example": "Engineers etch several layers onto a silicon chip.",
+              "exampleVi": "Các kỹ sư khắc nhiều lớp lên một con chip silicon."
+            },
+            {
+              "word": "layer",
+              "ipa": "/ˈleɪər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tầng, lớp",
+              "example": "Each layer of the circuit has a special function.",
+              "exampleVi": "Mỗi lớp của mạch có một chức năng riêng."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The first generation used vacuum tubes.",
+              "vi": "Thế hệ đầu tiên dùng bóng chân không."
+            },
+            {
+              "en": "Transistors made the second generation faster and smaller.",
+              "vi": "Bóng bán dẫn làm thế hệ thứ hai nhanh hơn và nhỏ hơn."
+            },
+            {
+              "en": "Newer machines are more dependable than their predecessors.",
+              "vi": "Máy mới đáng tin cậy hơn các máy tiền nhiệm."
+            },
+            {
+              "en": "Tiny circuits are etched onto a piece of silicon.",
+              "vi": "Các mạch nhỏ được khắc lên một miếng silicon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Characteristics of the Computer",
+      "description": "Khám phá các thiết bị mạng và những đặc tính chung của mọi máy tính.",
+      "lessons": [
+        {
+          "title": "Network Equipment",
+          "goal": "Nhận biết và gọi tên các thiết bị dùng để kết nối máy tính vào mạng.",
+          "tipVi": "Equipment là danh từ không đếm được nên không thêm s. Hãy nói a piece of equipment khi muốn chỉ một thiết bị.",
+          "vocabulary": [
+            {
+              "word": "network",
+              "ipa": "/ˈnetwɜːrk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mạng",
+              "example": "The company installed a new network last month.",
+              "exampleVi": "Công ty đã cài đặt một mạng mới vào tháng trước."
+            },
+            {
+              "word": "gateway",
+              "ipa": "/ˈɡeɪtweɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cổng kết nối giữa các mạng",
+              "example": "A gateway links the local network to the Internet.",
+              "exampleVi": "Cổng kết nối nối mạng cục bộ với Internet."
+            },
+            {
+              "word": "channel",
+              "ipa": "/ˈtʃænl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kênh",
+              "example": "Data travels through a high-speed channel.",
+              "exampleVi": "Dữ liệu truyền qua một kênh tốc độ cao."
+            },
+            {
+              "word": "multiplexor",
+              "ipa": "/ˈmʌltɪpleksər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ dồn kênh",
+              "example": "A multiplexor combines several signals into one line.",
+              "exampleVi": "Bộ dồn kênh gộp nhiều tín hiệu thành một đường."
+            },
+            {
+              "word": "acoustic coupler",
+              "ipa": "/əˈkuːstɪk ˈkʌplər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ ghép âm",
+              "example": "An acoustic coupler sends data over a telephone line.",
+              "exampleVi": "Bộ ghép âm gửi dữ liệu qua đường dây điện thoại."
+            },
+            {
+              "word": "cluster controller",
+              "ipa": "/ˈklʌstər kənˈtroʊlər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ điều khiển trùm",
+              "example": "Each terminal connects to a cluster controller.",
+              "exampleVi": "Mỗi thiết bị đầu cuối kết nối với một bộ điều khiển trùm."
+            },
+            {
+              "word": "equipment",
+              "ipa": "/ɪˈkwɪpmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trang thiết bị",
+              "example": "The network equipment is kept in a cool room.",
+              "exampleVi": "Thiết bị mạng được giữ trong một phòng mát."
+            },
+            {
+              "word": "teleconference",
+              "ipa": "/ˈtelikɑːnfrəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hội thảo từ xa",
+              "example": "We joined a teleconference with our partners abroad.",
+              "exampleVi": "Chúng tôi tham gia một hội thảo từ xa với đối tác ở nước ngoài."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Our office has a fast and reliable network.",
+              "vi": "Văn phòng chúng tôi có một mạng nhanh và đáng tin cậy."
+            },
+            {
+              "en": "The gateway connects two different networks.",
+              "vi": "Cổng kết nối nối hai mạng khác nhau."
+            },
+            {
+              "en": "Each channel carries a separate signal.",
+              "vi": "Mỗi kênh mang một tín hiệu riêng biệt."
+            },
+            {
+              "en": "The technician checked all the equipment this morning.",
+              "vi": "Kỹ thuật viên đã kiểm tra toàn bộ thiết bị sáng nay."
+            }
+          ]
+        },
+        {
+          "title": "Qualities of Computers",
+          "goal": "Diễn đạt các đặc tính nổi bật của máy tính và cách các thiết bị tương tác với nhau.",
+          "tipVi": "Danh từ characteristic thường đi với giới từ of, ví dụ a characteristic of computers. Động từ interact đi với with: interact with the user.",
+          "vocabulary": [
+            {
+              "word": "characteristic",
+              "ipa": "/ˌkærəktəˈrɪstɪk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đặc tính",
+              "example": "Speed is an important characteristic of every computer.",
+              "exampleVi": "Tốc độ là một đặc tính quan trọng của mọi máy tính."
+            },
+            {
+              "word": "reliability",
+              "ipa": "/rɪˌlaɪəˈbɪləti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ tin cậy",
+              "example": "Reliability matters more than price for this server.",
+              "exampleVi": "Độ tin cậy quan trọng hơn giá đối với máy chủ này."
+            },
+            {
+              "word": "peripheral",
+              "ipa": "/pəˈrɪfərəl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "ngoại vi",
+              "example": "A keyboard is a peripheral device.",
+              "exampleVi": "Bàn phím là một thiết bị ngoại vi."
+            },
+            {
+              "word": "interact",
+              "ipa": "/ˌɪntərˈækt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "tương tác",
+              "example": "Users interact with the system through a keyboard.",
+              "exampleVi": "Người dùng tương tác với hệ thống qua bàn phím."
+            },
+            {
+              "word": "tremendous",
+              "ipa": "/trəˈmendəs/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "to lớn, khủng khiếp",
+              "example": "Computers process a tremendous amount of data daily.",
+              "exampleVi": "Máy tính xử lý một lượng dữ liệu khổng lồ mỗi ngày."
+            },
+            {
+              "word": "centerpiece",
+              "ipa": "/ˈsentərpiːs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ phận trung tâm",
+              "example": "The CPU is the centerpiece of the computer.",
+              "exampleVi": "CPU là bộ phận trung tâm của máy tính."
+            },
+            {
+              "word": "convert",
+              "ipa": "/kənˈvɜːrt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "chuyển đổi",
+              "example": "The device can convert signals into readable text.",
+              "exampleVi": "Thiết bị có thể chuyển đổi tín hiệu thành văn bản đọc được."
+            },
+            {
+              "word": "access",
+              "ipa": "/ˈækses/",
+              "partOfSpeech": "v.",
+              "meaningVi": "truy cập",
+              "example": "Students can access the data from any terminal.",
+              "exampleVi": "Sinh viên có thể truy cập dữ liệu từ bất kỳ thiết bị đầu cuối nào."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "High speed is a key characteristic of computers.",
+              "vi": "Tốc độ cao là một đặc tính then chốt của máy tính."
+            },
+            {
+              "en": "Every peripheral device is attached to the CPU.",
+              "vi": "Mọi thiết bị ngoại vi đều được gắn vào CPU."
+            },
+            {
+              "en": "Users interact with the machine all day.",
+              "vi": "Người dùng tương tác với máy cả ngày."
+            },
+            {
+              "en": "The processor can convert input into useful results.",
+              "vi": "Bộ xử lý có thể chuyển đổi đầu vào thành kết quả hữu ích."
+            },
+            {
+              "en": "A computer has a tremendous capacity to store information.",
+              "vi": "Máy tính có khả năng lưu trữ thông tin rất lớn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hardware and Software",
+      "description": "Phân biệt phần cứng, phần mềm và cách chúng phối hợp để tạo thành một hệ thống máy tính hoàn chỉnh.",
+      "lessons": [
+        {
+          "title": "Understanding Hardware",
+          "goal": "Mô tả các bộ phận vật lý của hệ thống máy tính và các dạng đầu ra đa phương tiện.",
+          "tipVi": "Hardware và graphics là danh từ không đếm được nên không dùng a/an. Graphics có s nhưng vẫn đi với động từ số ít khi chỉ lĩnh vực.",
+          "vocabulary": [
+            {
+              "word": "hardware",
+              "ipa": "/ˈhɑːrdwer/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần cứng",
+              "example": "The computer is the hardware of the system.",
+              "exampleVi": "Máy tính là phần cứng của hệ thống."
+            },
+            {
+              "word": "physical",
+              "ipa": "/ˈfɪzɪkl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về vật chất",
+              "example": "Hardware means the physical parts of a computer.",
+              "exampleVi": "Phần cứng nghĩa là các bộ phận vật lý của máy tính."
+            },
+            {
+              "word": "electromechanical",
+              "ipa": "/ɪˌlektroʊmɪˈkænɪkl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "cơ điện tử",
+              "example": "A printer is an electromechanical device.",
+              "exampleVi": "Máy in là một thiết bị cơ điện tử."
+            },
+            {
+              "word": "display",
+              "ipa": "/dɪˈspleɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "màn hình hiển thị",
+              "example": "The new display shows sharp colour images.",
+              "exampleVi": "Màn hình mới hiển thị hình ảnh màu sắc nét."
+            },
+            {
+              "word": "graphics",
+              "ipa": "/ˈɡræfɪks/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đồ họa",
+              "example": "Good graphics make the program easier to use.",
+              "exampleVi": "Đồ họa tốt làm chương trình dễ sử dụng hơn."
+            },
+            {
+              "word": "multimedia",
+              "ipa": "/ˌmʌltiˈmiːdiə/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đa phương tiện",
+              "example": "Multimedia combines text, sound and video.",
+              "exampleVi": "Đa phương tiện kết hợp văn bản, âm thanh và video."
+            },
+            {
+              "word": "animation",
+              "ipa": "/ˌænɪˈmeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hoạt hình",
+              "example": "The lesson includes a short animation of the CPU.",
+              "exampleVi": "Bài học có một đoạn hoạt hình ngắn về CPU."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Hardware is the physical part of a computer system.",
+              "vi": "Phần cứng là bộ phận vật lý của hệ thống máy tính."
+            },
+            {
+              "en": "The display shows the results of processing.",
+              "vi": "Màn hình hiển thị kết quả xử lý."
+            },
+            {
+              "en": "This laptop has excellent graphics and sound.",
+              "vi": "Chiếc laptop này có đồ họa và âm thanh tuyệt vời."
+            },
+            {
+              "en": "Students enjoy multimedia lessons with animation.",
+              "vi": "Sinh viên thích các bài học đa phương tiện có hoạt hình."
+            }
+          ]
+        },
+        {
+          "title": "Understanding Software",
+          "goal": "Giải thích vai trò của phần mềm, chương trình và cách máy tính thực thi nhiệm vụ.",
+          "tipVi": "Software là danh từ không đếm được. Muốn đếm hãy nói a software package hoặc a piece of software.",
+          "vocabulary": [
+            {
+              "word": "software",
+              "ipa": "/ˈsɔːftwer/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần mềm",
+              "example": "Software directs the processing of data.",
+              "exampleVi": "Phần mềm điều khiển việc xử lý dữ liệu."
+            },
+            {
+              "word": "package",
+              "ipa": "/ˈpækɪdʒ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "gói phần mềm",
+              "example": "This package includes both hardware and software.",
+              "exampleVi": "Gói này gồm cả phần cứng và phần mềm."
+            },
+            {
+              "word": "execute",
+              "ipa": "/ˈeksɪkjuːt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "thi hành, thực thi",
+              "example": "The processor will execute the program step by step.",
+              "exampleVi": "Bộ xử lý sẽ thực thi chương trình từng bước."
+            },
+            {
+              "word": "encode",
+              "ipa": "/ɪnˈkoʊd/",
+              "partOfSpeech": "v.",
+              "meaningVi": "mã hóa",
+              "example": "We must encode the data before sending it.",
+              "exampleVi": "Chúng ta phải mã hóa dữ liệu trước khi gửi."
+            },
+            {
+              "word": "recognize",
+              "ipa": "/ˈrekəɡnaɪz/",
+              "partOfSpeech": "v.",
+              "meaningVi": "nhận ra, nhận diện",
+              "example": "The system can recognize special characters.",
+              "exampleVi": "Hệ thống có thể nhận diện các ký tự đặc biệt."
+            },
+            {
+              "word": "document",
+              "ipa": "/ˈdɑːkjumənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "văn bản, tài liệu",
+              "example": "She saved the document on the hard disk.",
+              "exampleVi": "Cô ấy đã lưu văn bản trên ổ đĩa cứng."
+            },
+            {
+              "word": "task",
+              "ipa": "/tæsk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhiệm vụ",
+              "example": "Systems software directs the computer to perform a task.",
+              "exampleVi": "Phần mềm hệ thống chỉ dẫn máy tính thực hiện một nhiệm vụ."
+            },
+            {
+              "word": "solve",
+              "ipa": "/sɑːlv/",
+              "partOfSpeech": "v.",
+              "meaningVi": "giải quyết",
+              "example": "Computer systems help us solve complex problems.",
+              "exampleVi": "Hệ thống máy tính giúp chúng ta giải quyết các vấn đề phức tạp."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Systems software controls the activities of the hardware.",
+              "vi": "Phần mềm hệ thống điều khiển hoạt động của phần cứng."
+            },
+            {
+              "en": "The program will execute when it is in memory.",
+              "vi": "Chương trình sẽ thực thi khi nó nằm trong bộ nhớ."
+            },
+            {
+              "en": "The computer cannot recognize this type of document.",
+              "vi": "Máy tính không nhận diện được loại văn bản này."
+            },
+            {
+              "en": "Software helps us solve many everyday tasks.",
+              "vi": "Phần mềm giúp chúng ta giải quyết nhiều nhiệm vụ hằng ngày."
+            },
+            {
+              "en": "A complete package is called a turnkey system.",
+              "vi": "Một gói hoàn chỉnh được gọi là hệ thống turnkey."
+            }
+          ]
+        },
+        {
+          "title": "Building a Computer System",
+          "goal": "Thảo luận cách chọn lựa và phối hợp các thành phần để xây dựng một hệ thống hiệu quả.",
+          "tipVi": "Superior to dùng với to chứ không dùng than. Hãy nói This system is superior to that one.",
+          "vocabulary": [
+            {
+              "word": "coordinate",
+              "ipa": "/koʊˈɔːrdɪneɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "phối hợp",
+              "example": "Software helps coordinate the activities of the hardware.",
+              "exampleVi": "Phần mềm giúp phối hợp các hoạt động của phần cứng."
+            },
+            {
+              "word": "distribute",
+              "ipa": "/dɪˈstrɪbjuːt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "phân phối",
+              "example": "The company will distribute the software next week.",
+              "exampleVi": "Công ty sẽ phân phối phần mềm vào tuần tới."
+            },
+            {
+              "word": "service",
+              "ipa": "/ˈsɜːrvɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dịch vụ",
+              "example": "An online service stores our files safely.",
+              "exampleVi": "Một dịch vụ trực tuyến lưu trữ tệp của chúng tôi an toàn."
+            },
+            {
+              "word": "online",
+              "ipa": "/ˌɑːnˈlaɪn/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "trực tuyến",
+              "example": "Many students attend online courses nowadays.",
+              "exampleVi": "Ngày nay nhiều sinh viên tham gia các khóa học trực tuyến."
+            },
+            {
+              "word": "expertise",
+              "ipa": "/ˌekspɜːrˈtiːz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự thành thạo, chuyên môn",
+              "example": "Choosing a system requires technical expertise.",
+              "exampleVi": "Việc chọn một hệ thống đòi hỏi chuyên môn kỹ thuật."
+            },
+            {
+              "word": "sophistication",
+              "ipa": "/səˌfɪstɪˈkeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự phức tạp, tinh vi",
+              "example": "The sophistication of modern software is impressive.",
+              "exampleVi": "Sự tinh vi của phần mềm hiện đại thật ấn tượng."
+            },
+            {
+              "word": "estimate",
+              "ipa": "/ˈestɪmeɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "ước lượng",
+              "example": "Engineers estimate the cost of the new system.",
+              "exampleVi": "Các kỹ sư ước lượng chi phí của hệ thống mới."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A good system needs skilled people to coordinate it.",
+              "vi": "Một hệ thống tốt cần người có kỹ năng để phối hợp."
+            },
+            {
+              "en": "Our team will distribute the new package tomorrow.",
+              "vi": "Nhóm chúng tôi sẽ phân phối gói mới vào ngày mai."
+            },
+            {
+              "en": "The online service is cheaper than the old one.",
+              "vi": "Dịch vụ trực tuyến rẻ hơn dịch vụ cũ."
+            },
+            {
+              "en": "We need expertise to select the right components.",
+              "vi": "Chúng ta cần chuyên môn để chọn đúng các thành phần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mainframes",
+      "description": "Tìm hiểu về máy tính lớn, các hệ thống truyền thông và xu hướng phát triển của công nghệ.",
+      "lessons": [
+        {
+          "title": "Large Computer Systems",
+          "goal": "Mô tả máy tính lớn, cấu hình và cách tổ chức hệ thống dữ liệu.",
+          "tipVi": "Mainframe nhấn âm đầu: /ˈmeɪnfreɪm/. Cụm distributed system là danh từ ghép nên dùng a distributed system.",
+          "vocabulary": [
+            {
+              "word": "mainframe",
+              "ipa": "/ˈmeɪnfreɪm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy tính lớn",
+              "example": "A mainframe can process immense amounts of data.",
+              "exampleVi": "Máy tính lớn có thể xử lý lượng dữ liệu khổng lồ."
+            },
+            {
+              "word": "configuration",
+              "ipa": "/kənˌfɪɡjəˈreɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cấu hình",
+              "example": "The configuration of this server is quite complex.",
+              "exampleVi": "Cấu hình của máy chủ này khá phức tạp."
+            },
+            {
+              "word": "database",
+              "ipa": "/ˈdeɪtəbeɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cơ sở dữ liệu",
+              "example": "The bank keeps customer records in a database.",
+              "exampleVi": "Ngân hàng lưu hồ sơ khách hàng trong một cơ sở dữ liệu."
+            },
+            {
+              "word": "distributed system",
+              "ipa": "/dɪˈstrɪbjutɪd ˈsɪstəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hệ phân tán",
+              "example": "A distributed system spreads the work across many computers.",
+              "exampleVi": "Hệ phân tán chia công việc ra nhiều máy tính."
+            },
+            {
+              "word": "supplier",
+              "ipa": "/səˈplaɪər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhà cung cấp",
+              "example": "The supplier delivered the new mainframe on Monday.",
+              "exampleVi": "Nhà cung cấp đã giao máy tính lớn mới vào thứ Hai."
+            },
+            {
+              "word": "install",
+              "ipa": "/ɪnˈstɔːl/",
+              "partOfSpeech": "v.",
+              "meaningVi": "cài đặt",
+              "example": "Technicians install the machine in a cool room.",
+              "exampleVi": "Các kỹ thuật viên cài đặt máy trong một phòng mát."
+            },
+            {
+              "word": "powerful",
+              "ipa": "/ˈpaʊərfl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "mạnh mẽ, công suất lớn",
+              "example": "Mainframes are very powerful and can execute jobs rapidly.",
+              "exampleVi": "Máy tính lớn rất mạnh và có thể thực thi tác vụ nhanh chóng."
+            },
+            {
+              "word": "require",
+              "ipa": "/rɪˈkwaɪər/",
+              "partOfSpeech": "v.",
+              "meaningVi": "yêu cầu, đòi hỏi",
+              "example": "These machines require a special cooling system.",
+              "exampleVi": "Những máy này đòi hỏi một hệ thống làm mát đặc biệt."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Large banks use a mainframe every day.",
+              "vi": "Các ngân hàng lớn dùng máy tính lớn mỗi ngày."
+            },
+            {
+              "en": "The database holds millions of customer records.",
+              "vi": "Cơ sở dữ liệu chứa hàng triệu hồ sơ khách hàng."
+            },
+            {
+              "en": "The supplier will install the new machine soon.",
+              "vi": "Nhà cung cấp sẽ sớm cài đặt máy mới."
+            },
+            {
+              "en": "Mainframes are expensive to buy and to operate.",
+              "vi": "Máy tính lớn đắt để mua và để vận hành."
+            }
+          ]
+        },
+        {
+          "title": "Design and Communication",
+          "goal": "Dùng thuật ngữ về giao thức, giao diện, truy vấn và thiết kế hệ thống.",
+          "tipVi": "Design vừa là động từ vừa là danh từ, trọng âm ở âm tiết thứ hai: /dɪˈzaɪn/. Phân biệt interface (danh từ, nhấn âm đầu) với các từ mượn khác.",
+          "vocabulary": [
+            {
+              "word": "protocol",
+              "ipa": "/ˈproʊtəkɔːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao thức",
+              "example": "Both computers must follow the same protocol.",
+              "exampleVi": "Cả hai máy tính phải tuân theo cùng một giao thức."
+            },
+            {
+              "word": "interface",
+              "ipa": "/ˈɪntərfeɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao diện",
+              "example": "The new interface is easy for beginners to use.",
+              "exampleVi": "Giao diện mới dễ dùng cho người mới bắt đầu."
+            },
+            {
+              "word": "communication",
+              "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự liên lạc, truyền thông",
+              "example": "Fibre-optic cable improves communication between the offices.",
+              "exampleVi": "Cáp quang cải thiện liên lạc giữa các văn phòng."
+            },
+            {
+              "word": "query",
+              "ipa": "/ˈkwɪri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "truy vấn",
+              "example": "The system parses each query before searching.",
+              "exampleVi": "Hệ thống phân tích mỗi truy vấn trước khi tìm kiếm."
+            },
+            {
+              "word": "design",
+              "ipa": "/dɪˈzaɪn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "thiết kế",
+              "example": "Engineers design the network for maximum speed.",
+              "exampleVi": "Các kỹ sư thiết kế mạng để đạt tốc độ tối đa."
+            },
+            {
+              "word": "flexible",
+              "ipa": "/ˈfleksəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "mềm dẻo, linh hoạt",
+              "example": "A flexible system can adapt to new needs.",
+              "exampleVi": "Một hệ thống linh hoạt có thể thích nghi với nhu cầu mới."
+            },
+            {
+              "word": "hybrid",
+              "ipa": "/ˈhaɪbrɪd/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "lai",
+              "example": "A hybrid computer combines digital and analog features.",
+              "exampleVi": "Máy tính lai kết hợp đặc điểm số và tương tự."
+            },
+            {
+              "word": "simulate",
+              "ipa": "/ˈsɪmjuleɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "mô phỏng",
+              "example": "The program can simulate a flight in real time.",
+              "exampleVi": "Chương trình có thể mô phỏng một chuyến bay theo thời gian thực."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A common protocol allows machines to communicate.",
+              "vi": "Một giao thức chung cho phép các máy giao tiếp."
+            },
+            {
+              "en": "The user sends a query to the database.",
+              "vi": "Người dùng gửi một truy vấn tới cơ sở dữ liệu."
+            },
+            {
+              "en": "We want a flexible and simple interface.",
+              "vi": "Chúng tôi muốn một giao diện linh hoạt và đơn giản."
+            },
+            {
+              "en": "A hybrid machine can simulate many real situations.",
+              "vi": "Máy lai có thể mô phỏng nhiều tình huống thực tế."
+            }
+          ]
+        },
+        {
+          "title": "Trends and Impact",
+          "goal": "Thảo luận tác động và xu hướng phát triển của máy tính lớn.",
+          "tipVi": "Increase và reduce là cặp từ trái nghĩa dùng rất nhiều trong báo cáo. Với danh từ impact, hãy dùng cụm have an impact on.",
+          "vocabulary": [
+            {
+              "word": "predict",
+              "ipa": "/prɪˈdɪkt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "dự đoán",
+              "example": "Experts predict that computers will become smaller.",
+              "exampleVi": "Các chuyên gia dự đoán máy tính sẽ nhỏ hơn."
+            },
+            {
+              "word": "potential",
+              "ipa": "/pəˈtenʃl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tiềm năng",
+              "example": "Mainframes still have great potential in business.",
+              "exampleVi": "Máy tính lớn vẫn có tiềm năng lớn trong kinh doanh."
+            },
+            {
+              "word": "impact",
+              "ipa": "/ˈɪmpækt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tác động",
+              "example": "Computers have a huge impact on modern life.",
+              "exampleVi": "Máy tính có tác động rất lớn đến đời sống hiện đại."
+            },
+            {
+              "word": "increase",
+              "ipa": "/ɪnˈkriːs/",
+              "partOfSpeech": "v.",
+              "meaningVi": "tăng",
+              "example": "New chips increase the speed of processing.",
+              "exampleVi": "Các chip mới làm tăng tốc độ xử lý."
+            },
+            {
+              "word": "reduce",
+              "ipa": "/rɪˈduːs/",
+              "partOfSpeech": "v.",
+              "meaningVi": "giảm",
+              "example": "Better design can reduce the size of the machine.",
+              "exampleVi": "Thiết kế tốt hơn có thể giảm kích thước máy."
+            },
+            {
+              "word": "encourage",
+              "ipa": "/ɪnˈkɜːrɪdʒ/",
+              "partOfSpeech": "v.",
+              "meaningVi": "khuyến khích",
+              "example": "Lower prices encourage more people to buy computers.",
+              "exampleVi": "Giá thấp hơn khuyến khích nhiều người mua máy tính hơn."
+            },
+            {
+              "word": "global",
+              "ipa": "/ˈɡloʊbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "toàn cầu",
+              "example": "The Internet is a global network.",
+              "exampleVi": "Internet là một mạng toàn cầu."
+            },
+            {
+              "word": "immense",
+              "ipa": "/ɪˈmens/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "bao la, rộng lớn",
+              "example": "Banks handle an immense volume of daily transactions.",
+              "exampleVi": "Các ngân hàng xử lý khối lượng giao dịch khổng lồ mỗi ngày."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Experts predict the demand will increase next year.",
+              "vi": "Các chuyên gia dự đoán nhu cầu sẽ tăng vào năm sau."
+            },
+            {
+              "en": "Technology can reduce costs in many companies.",
+              "vi": "Công nghệ có thể giảm chi phí ở nhiều công ty."
+            },
+            {
+              "en": "The network has a global impact on business.",
+              "vi": "Mạng này có tác động toàn cầu đến kinh doanh."
+            },
+            {
+              "en": "Cheaper hardware will encourage more people to learn.",
+              "vi": "Phần cứng rẻ hơn sẽ khuyến khích nhiều người học hơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Central Processing Unit",
+      "description": "Tìm hiểu CPU, hệ thống thông tin và cách dữ liệu được truy xuất, xử lý chính xác.",
+      "lessons": [
+        {
+          "title": "Inside the CPU",
+          "goal": "Diễn đạt vai trò của CPU và sự chính xác trong xử lý thông tin.",
+          "tipVi": "Precise và accuracy cùng nghĩa về độ chính xác nhưng khác từ loại: precise là tính từ, accuracy là danh từ. Computer science là cụm danh từ không đếm được.",
+          "vocabulary": [
+            {
+              "word": "computer science",
+              "ipa": "/kəmˈpjuːtər ˈsaɪəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khoa học máy tính",
+              "example": "She studies computer science at the university.",
+              "exampleVi": "Cô ấy học khoa học máy tính ở trường đại học."
+            },
+            {
+              "word": "accuracy",
+              "ipa": "/ˈækjərəsi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự chính xác",
+              "example": "The accuracy of the results is very high.",
+              "exampleVi": "Độ chính xác của kết quả rất cao."
+            },
+            {
+              "word": "precise",
+              "ipa": "/prɪˈsaɪs/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "chính xác",
+              "example": "More precise terms are used in computer science.",
+              "exampleVi": "Trong khoa học máy tính người ta dùng các thuật ngữ chính xác hơn."
+            },
+            {
+              "word": "objective",
+              "ipa": "/əbˈdʒektɪv/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mục tiêu, mục đích",
+              "example": "The main objective is to reduce processing time.",
+              "exampleVi": "Mục tiêu chính là giảm thời gian xử lý."
+            },
+            {
+              "word": "pinpoint",
+              "ipa": "/ˈpɪnpɔɪnt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "chỉ ra một cách chính xác",
+              "example": "The engineer could pinpoint the cause of the failure.",
+              "exampleVi": "Kỹ sư có thể chỉ ra chính xác nguyên nhân của sự cố."
+            },
+            {
+              "word": "relevant",
+              "ipa": "/ˈreləvənt/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thích hợp, có liên quan",
+              "example": "Only relevant data is sent to the processor.",
+              "exampleVi": "Chỉ dữ liệu liên quan mới được gửi đến bộ xử lý."
+            },
+            {
+              "word": "retrieve",
+              "ipa": "/rɪˈtriːv/",
+              "partOfSpeech": "v.",
+              "meaningVi": "lấy ra, truy xuất",
+              "example": "The CPU can retrieve information from memory.",
+              "exampleVi": "CPU có thể truy xuất thông tin từ bộ nhớ."
+            },
+            {
+              "word": "sufficient",
+              "ipa": "/səˈfɪʃnt/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "đủ, thích đáng",
+              "example": "Sufficient memory is needed to run the program.",
+              "exampleVi": "Cần đủ bộ nhớ để chạy chương trình."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The CPU controls all the activities in a computer.",
+              "vi": "CPU điều khiển mọi hoạt động trong máy tính."
+            },
+            {
+              "en": "It can retrieve data and store the results.",
+              "vi": "Nó có thể truy xuất dữ liệu và lưu kết quả."
+            },
+            {
+              "en": "We need accuracy when we process financial data.",
+              "vi": "Chúng ta cần sự chính xác khi xử lý dữ liệu tài chính."
+            },
+            {
+              "en": "The program needs sufficient memory to run properly.",
+              "vi": "Chương trình cần đủ bộ nhớ để chạy đúng."
+            }
+          ]
+        },
+        {
+          "title": "Information Systems at Work",
+          "goal": "Mô tả cách hệ thống thông tin hỗ trợ giao dịch và công việc kinh doanh.",
+          "tipVi": "Responsible đi với giới từ for: responsible for the activities. Trend có thể là danh từ hoặc động từ nhưng thường gặp hơn ở dạng danh từ.",
+          "vocabulary": [
+            {
+              "word": "information system",
+              "ipa": "/ˌɪnfərˈmeɪʃn ˈsɪstəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hệ thống thông tin",
+              "example": "The company bought a new information system.",
+              "exampleVi": "Công ty đã mua một hệ thống thông tin mới."
+            },
+            {
+              "word": "transaction",
+              "ipa": "/trænˈzækʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao dịch",
+              "example": "Each transaction is recorded in the database.",
+              "exampleVi": "Mỗi giao dịch được ghi lại trong cơ sở dữ liệu."
+            },
+            {
+              "word": "financial",
+              "ipa": "/faɪˈnænʃl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về tài chính",
+              "example": "Financial reports are produced by the computer.",
+              "exampleVi": "Các báo cáo tài chính được tạo ra bởi máy tính."
+            },
+            {
+              "word": "situation",
+              "ipa": "/ˌsɪtʃuˈeɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tình huống, bối cảnh",
+              "example": "The system can analyze any business situation.",
+              "exampleVi": "Hệ thống có thể phân tích mọi tình huống kinh doanh."
+            },
+            {
+              "word": "trend",
+              "ipa": "/trend/",
+              "partOfSpeech": "n.",
+              "meaningVi": "xu hướng",
+              "example": "There is a trend toward smaller and faster machines.",
+              "exampleVi": "Có một xu hướng hướng tới máy nhỏ hơn và nhanh hơn."
+            },
+            {
+              "word": "concentrate",
+              "ipa": "/ˈkɑːnsntreɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "tập trung",
+              "example": "Staff can concentrate on creative work.",
+              "exampleVi": "Nhân viên có thể tập trung vào công việc sáng tạo."
+            },
+            {
+              "word": "responsible",
+              "ipa": "/rɪˈspɑːnsəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "chịu trách nhiệm",
+              "example": "The CPU is responsible for all activities in the computer.",
+              "exampleVi": "CPU chịu trách nhiệm cho mọi hoạt động trong máy tính."
+            },
+            {
+              "word": "economical",
+              "ipa": "/ˌekəˈnɑːmɪkl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tiết kiệm, kinh tế",
+              "example": "This model is more economical than the older one.",
+              "exampleVi": "Mẫu này tiết kiệm hơn mẫu cũ."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "An information system helps managers make better decisions.",
+              "vi": "Hệ thống thông tin giúp các nhà quản lý đưa ra quyết định tốt hơn."
+            },
+            {
+              "en": "Every financial transaction is stored for later use.",
+              "vi": "Mọi giao dịch tài chính đều được lưu để dùng sau."
+            },
+            {
+              "en": "Analysts study the trend in sales each month.",
+              "vi": "Các nhà phân tích nghiên cứu xu hướng doanh số mỗi tháng."
+            },
+            {
+              "en": "We need an economical solution for this situation.",
+              "vi": "Chúng tôi cần một giải pháp tiết kiệm cho tình huống này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Types of Memory",
+      "description": "So sánh bộ nhớ lõi, bộ nhớ bán dẫn và bộ nhớ bọt qua lịch sử phát triển.",
+      "lessons": [
+        {
+          "title": "Early Computer Memory",
+          "goal": "Mô tả cấu tạo của bộ nhớ lõi trong những chiếc máy tính đầu tiên.",
+          "tipVi": "Horizontal và vertical là cặp từ chỉ phương ngang và dọc. Hãy đọc nhấn âm thứ ba của horizontal: /ˌhɔːrəˈzɑːntl/.",
+          "vocabulary": [
+            {
+              "word": "core memory",
+              "ipa": "/kɔːr ˈmeməri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ nhớ lõi",
+              "example": "Core memory dominated the market until the mid 1970s.",
+              "exampleVi": "Bộ nhớ lõi thống trị thị trường đến giữa thập niên 1970."
+            },
+            {
+              "word": "ferrite ring",
+              "ipa": "/ˈferaɪt rɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vòng nhiễm từ",
+              "example": "Each ferrite ring could be magnetized or demagnetized.",
+              "exampleVi": "Mỗi vòng nhiễm từ có thể được từ hóa hoặc khử từ."
+            },
+            {
+              "word": "wire",
+              "ipa": "/ˈwaɪər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dây điện",
+              "example": "An electric current passed through each wire.",
+              "exampleVi": "Dòng điện chạy qua mỗi sợi dây."
+            },
+            {
+              "word": "horizontal",
+              "ipa": "/ˌhɔːrəˈzɑːntl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "nằm ngang",
+              "example": "The grid had fine horizontal and vertical wires.",
+              "exampleVi": "Lưới có các sợi dây mảnh nằm ngang và dọc."
+            },
+            {
+              "word": "vertical",
+              "ipa": "/ˈvɜːrtɪkl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thẳng đứng, dọc",
+              "example": "A vertical wire crosses a horizontal wire.",
+              "exampleVi": "Một dây dọc cắt ngang một dây ngang."
+            },
+            {
+              "word": "intersection",
+              "ipa": "/ˌɪntərˈsekʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao điểm",
+              "example": "There was a small ring at every intersection.",
+              "exampleVi": "Có một vòng nhỏ tại mỗi giao điểm."
+            },
+            {
+              "word": "unique",
+              "ipa": "/juˈniːk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "duy nhất",
+              "example": "Every core had its unique address.",
+              "exampleVi": "Mỗi lõi có một địa chỉ duy nhất."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The first computers used a grid of fine wires.",
+              "vi": "Các máy tính đầu tiên dùng một lưới dây mảnh."
+            },
+            {
+              "en": "Each core stored one binary digit, zero or one.",
+              "vi": "Mỗi lõi lưu một chữ số nhị phân, không hoặc một."
+            },
+            {
+              "en": "Early machines held about eighty thousand bits.",
+              "vi": "Các máy đời đầu chứa khoảng tám mươi nghìn bit."
+            },
+            {
+              "en": "Electric current identified each core by its address.",
+              "vi": "Dòng điện xác định mỗi lõi bằng địa chỉ của nó."
+            }
+          ]
+        },
+        {
+          "title": "Modern Computer Memory",
+          "goal": "So sánh bộ nhớ bán dẫn và bộ nhớ bọt về dung lượng và khả năng giữ thông tin.",
+          "tipVi": "Dùng whereas hoặc however để đối chiếu hai loại bộ nhớ trong một câu. Respective thường đi với số nhiều, ví dụ their respective addresses.",
+          "vocabulary": [
+            {
+              "word": "semiconductor memory",
+              "ipa": "/ˌsemikənˈdʌktər ˈmeməri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ nhớ bán dẫn",
+              "example": "Semiconductor memory is smaller and faster than core memory.",
+              "exampleVi": "Bộ nhớ bán dẫn nhỏ hơn và nhanh hơn bộ nhớ lõi."
+            },
+            {
+              "word": "bubble memory",
+              "ipa": "/ˈbʌbl ˈmeməri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ nhớ bọt",
+              "example": "Bubble memory was another development in computer memories.",
+              "exampleVi": "Bộ nhớ bọt là một bước phát triển khác của bộ nhớ máy tính."
+            },
+            {
+              "word": "capacity",
+              "ipa": "/kəˈpæsəti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dung lượng",
+              "example": "Modern chips have a much larger capacity.",
+              "exampleVi": "Các chip hiện đại có dung lượng lớn hơn nhiều."
+            },
+            {
+              "word": "retain",
+              "ipa": "/rɪˈteɪn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "giữ lại, duy trì",
+              "example": "Core memory could retain data during a power failure.",
+              "exampleVi": "Bộ nhớ lõi có thể giữ dữ liệu khi mất điện."
+            },
+            {
+              "word": "dominate",
+              "ipa": "/ˈdɑːmɪneɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "thống trị",
+              "example": "Silicon chips began to dominate the market.",
+              "exampleVi": "Chip silicon bắt đầu thống trị thị trường."
+            },
+            {
+              "word": "respective",
+              "ipa": "/rɪˈspektɪv/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tương ứng",
+              "example": "The cores were found by their respective addresses.",
+              "exampleVi": "Các lõi được tìm thấy theo địa chỉ tương ứng của chúng."
+            },
+            {
+              "word": "inspiration",
+              "ipa": "/ˌɪnspəˈreɪʃn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nguồn cảm hứng",
+              "example": "Core memory was the inspiration for later designs.",
+              "exampleVi": "Bộ nhớ lõi là nguồn cảm hứng cho các thiết kế sau này."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Thousands of circuits are etched on one chip.",
+              "vi": "Hàng nghìn mạch được khắc trên một con chip."
+            },
+            {
+              "en": "Signals travel faster because the circuits are tiny.",
+              "vi": "Tín hiệu truyền nhanh hơn vì các mạch rất nhỏ."
+            },
+            {
+              "en": "Chip memory loses information when the power is removed.",
+              "vi": "Bộ nhớ chip mất thông tin khi bị cắt điện."
+            },
+            {
+              "en": "Computers have become smaller, faster and cheaper.",
+              "vi": "Máy tính đã trở nên nhỏ hơn, nhanh hơn và rẻ hơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Disk and Disk Drive",
+      "description": "Phân biệt các loại đĩa từ, cấu trúc đĩa và cách truy cập dữ liệu.",
+      "lessons": [
+        {
+          "title": "Types of Magnetic Disks",
+          "goal": "Mô tả cấu tạo vật lý của đĩa từ và các loại đĩa mềm, đĩa cứng.",
+          "tipVi": "Dùng whereas để đối chiếu đĩa mềm và đĩa cứng trong một câu. Từ cylinder đọc là /ˈsɪlɪndər/, âm đầu là s chứ không phải k.",
+          "vocabulary": [
+            {
+              "word": "cartridge",
+              "ipa": "/ˈkɑːrtrɪdʒ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đầu quay đĩa, hộp đĩa",
+              "example": "A disk cartridge is made of a single circular platter.",
+              "exampleVi": "Hộp đĩa được làm từ một đĩa phẳng tròn."
+            },
+            {
+              "word": "platter",
+              "ipa": "/ˈplætər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đĩa phẳng",
+              "example": "Each platter can be magnetized on both sides.",
+              "exampleVi": "Mỗi đĩa phẳng có thể được từ hóa trên cả hai mặt."
+            },
+            {
+              "word": "rigid",
+              "ipa": "/ˈrɪdʒɪd/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "cứng",
+              "example": "Hard disks are made from a rigid material.",
+              "exampleVi": "Đĩa cứng được làm từ vật liệu cứng."
+            },
+            {
+              "word": "cylinder",
+              "ipa": "/ˈsɪlɪndər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trụ",
+              "example": "A stack of tracks is called a cylinder.",
+              "exampleVi": "Một chồng các rãnh được gọi là một trụ."
+            },
+            {
+              "word": "concentric",
+              "ipa": "/kənˈsentrɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "đồng tâm",
+              "example": "The surface has concentric circles called tracks.",
+              "exampleVi": "Bề mặt có các vòng tròn đồng tâm gọi là rãnh."
+            },
+            {
+              "word": "deteriorate",
+              "ipa": "/dɪˈtɪriəreɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "hư hại, xuống cấp",
+              "example": "Dust can cause the recording condition to deteriorate.",
+              "exampleVi": "Bụi có thể làm tình trạng ghi của đĩa xuống cấp."
+            },
+            {
+              "word": "diskette",
+              "ipa": "/dɪˈsket/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đĩa mềm",
+              "example": "A diskette is light, flexible and inexpensive.",
+              "exampleVi": "Đĩa mềm nhẹ, dẻo và rẻ."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Magnetic disks are of two kinds, floppy and hard.",
+              "vi": "Đĩa từ có hai loại, đĩa mềm và đĩa cứng."
+            },
+            {
+              "en": "Floppy disks are made from plastic.",
+              "vi": "Đĩa mềm được làm từ nhựa."
+            },
+            {
+              "en": "Information is stored in magnetized spots on each track.",
+              "vi": "Thông tin được lưu trong các điểm nhiễm từ trên mỗi rãnh."
+            },
+            {
+              "en": "Eight bits usually make up one byte.",
+              "vi": "Tám bit thường tạo thành một byte."
+            }
+          ]
+        },
+        {
+          "title": "Accessing Disk Data",
+          "goal": "Giải thích cách ổ đĩa truy cập dữ liệu tuần tự và ngẫu nhiên.",
+          "tipVi": "Các từ ghép có dấu gạch nối như random-access hay sequential-access đứng trước danh từ như một tính từ, ví dụ random-access memory.",
+          "vocabulary": [
+            {
+              "word": "random-access",
+              "ipa": "/ˈrændəm ˈækses/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "truy cập ngẫu nhiên",
+              "example": "A magnetic disk is a random-access storage device.",
+              "exampleVi": "Đĩa từ là thiết bị lưu trữ truy cập ngẫu nhiên."
+            },
+            {
+              "word": "sequential-access",
+              "ipa": "/sɪˈkwenʃl ˈækses/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "truy cập tuần tự",
+              "example": "Tape is a sequential-access memory technology.",
+              "exampleVi": "Băng từ là công nghệ bộ nhớ truy cập tuần tự."
+            },
+            {
+              "word": "compiler",
+              "ipa": "/kəmˈpaɪlər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trình biên dịch",
+              "example": "The compiler translates the program into machine code.",
+              "exampleVi": "Trình biên dịch dịch chương trình sang mã máy."
+            },
+            {
+              "word": "schema",
+              "ipa": "/ˈskiːmə/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lược đồ",
+              "example": "The database schema describes how the data is organized.",
+              "exampleVi": "Lược đồ cơ sở dữ liệu mô tả cách tổ chức dữ liệu."
+            },
+            {
+              "word": "conceptual",
+              "ipa": "/kənˈseptʃuəl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về khái niệm",
+              "example": "The team drew a conceptual model of the system.",
+              "exampleVi": "Nhóm đã vẽ một mô hình khái niệm của hệ thống."
+            },
+            {
+              "word": "disk drive",
+              "ipa": "/dɪsk draɪv/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ổ đĩa",
+              "example": "The cartridge is mounted on a disk drive.",
+              "exampleVi": "Hộp đĩa được lắp vào ổ đĩa."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Tapes are read in order from start to end.",
+              "vi": "Băng từ được đọc theo thứ tự từ đầu đến cuối."
+            },
+            {
+              "en": "Disks provide rapid retrieval of any stored information.",
+              "vi": "Đĩa cho phép truy xuất nhanh mọi thông tin đã lưu."
+            },
+            {
+              "en": "Each block has its own address on the disk.",
+              "vi": "Mỗi khối có địa chỉ riêng trên đĩa."
+            },
+            {
+              "en": "The recording heads find the required record in milliseconds.",
+              "vi": "Các đầu ghi tìm bản ghi cần thiết trong vài mili giây."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Printers",
+      "description": "Phân loại máy in đập và không đập, so sánh chất lượng và tốc độ in.",
+      "lessons": [
+        {
+          "title": "Impact Printers",
+          "goal": "Mô tả cách hoạt động của máy in đập như máy in trống và máy in xích.",
+          "tipVi": "Strike là động từ bất quy tắc: strike, struck, struck. Khi mô tả máy in đập hãy dùng thì hiện tại đơn, ví dụ the hammer strikes the ribbon.",
+          "vocabulary": [
+            {
+              "word": "hammer",
+              "ipa": "/ˈhæmər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "búa",
+              "example": "Each hammer presses the paper against the ribbon.",
+              "exampleVi": "Mỗi chiếc búa ép giấy vào dải băng."
+            },
+            {
+              "word": "ribbon",
+              "ipa": "/ˈrɪbən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dải băng mực",
+              "example": "The printer needs a new ribbon.",
+              "exampleVi": "Máy in cần một dải băng mực mới."
+            },
+            {
+              "word": "strike",
+              "ipa": "/straɪk/",
+              "partOfSpeech": "v.",
+              "meaningVi": "đánh, đập",
+              "example": "In an impact printer, a hammer will strike the paper.",
+              "exampleVi": "Trong máy in đập, một chiếc búa sẽ đập vào giấy."
+            },
+            {
+              "word": "drum",
+              "ipa": "/drʌm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trống",
+              "example": "A drum printer has a rotating cylinder of characters.",
+              "exampleVi": "Máy in trống có một hình trụ quay chứa các ký tự."
+            },
+            {
+              "word": "chain",
+              "ipa": "/tʃeɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "xích, chuỗi",
+              "example": "A chain printer gives better quality than a drum printer.",
+              "exampleVi": "Máy in xích cho chất lượng tốt hơn máy in trống."
+            },
+            {
+              "word": "matrix",
+              "ipa": "/ˈmeɪtrɪks/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ma trận",
+              "example": "A dot matrix prints each character as small dots.",
+              "exampleVi": "Máy in ma trận điểm in mỗi ký tự bằng các chấm nhỏ."
+            },
+            {
+              "word": "inertia",
+              "ipa": "/ɪˈnɜːrʃə/",
+              "partOfSpeech": "n.",
+              "meaningVi": "quán tính",
+              "example": "The inertia of heavy parts slows the printing speed.",
+              "exampleVi": "Quán tính của các bộ phận nặng làm chậm tốc độ in."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "There are two basic types of printers.",
+              "vi": "Có hai loại máy in cơ bản."
+            },
+            {
+              "en": "Line printers are faster than other impact printers.",
+              "vi": "Máy in dòng nhanh hơn các máy in đập khác."
+            },
+            {
+              "en": "Printed output gives us a permanent record of results.",
+              "vi": "Bản in cho chúng ta một bản ghi lâu dài về kết quả."
+            },
+            {
+              "en": "The ribbon must be replaced when the print is faint.",
+              "vi": "Phải thay dải băng mực khi chữ in bị mờ."
+            }
+          ]
+        },
+        {
+          "title": "Non-impact Printers",
+          "goal": "So sánh chất lượng, số lượng và công nghệ của các máy in không đập.",
+          "tipVi": "Quality và quantity dễ nhầm vì viết gần giống nhau. Quality nói về chất lượng, quantity nói về số lượng.",
+          "vocabulary": [
+            {
+              "word": "thermal",
+              "ipa": "/ˈθɜːrml/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về nhiệt",
+              "example": "A thermal printer uses heat to mark the paper.",
+              "exampleVi": "Máy in nhiệt dùng nhiệt để tạo dấu trên giấy."
+            },
+            {
+              "word": "electrostatic",
+              "ipa": "/ɪˌlektroʊˈstætɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tĩnh điện",
+              "example": "An electrostatic printer charges the paper with electricity.",
+              "exampleVi": "Máy in tĩnh điện tích điện cho giấy."
+            },
+            {
+              "word": "beam",
+              "ipa": "/biːm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chùm tia",
+              "example": "A laser beam draws the image on the drum.",
+              "exampleVi": "Một chùm tia laze vẽ hình ảnh lên trống."
+            },
+            {
+              "word": "microfilm",
+              "ipa": "/ˈmaɪkroʊfɪlm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vi phim",
+              "example": "Large libraries store old records on microfilm.",
+              "exampleVi": "Các thư viện lớn lưu hồ sơ cũ trên vi phim."
+            },
+            {
+              "word": "quality",
+              "ipa": "/ˈkwɑːləti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chất lượng",
+              "example": "Laser printers give superb print quality.",
+              "exampleVi": "Máy in laze cho chất lượng bản in tuyệt vời."
+            },
+            {
+              "word": "quantity",
+              "ipa": "/ˈkwɑːntəti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "số lượng",
+              "example": "The office prints a large quantity of reports.",
+              "exampleVi": "Văn phòng in một số lượng lớn báo cáo."
+            },
+            {
+              "word": "superb",
+              "ipa": "/suːˈpɜːrb/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tuyệt vời, xuất sắc",
+              "example": "The new printer produces superb colour images.",
+              "exampleVi": "Máy in mới tạo ra hình ảnh màu tuyệt vời."
+            },
+            {
+              "word": "noticeable",
+              "ipa": "/ˈnoʊtɪsəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "dễ nhận thấy",
+              "example": "The difference in quality is easily noticeable.",
+              "exampleVi": "Sự khác biệt về chất lượng rất dễ nhận thấy."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Thermal printers are capable of shading.",
+              "vi": "Máy in nhiệt có khả năng tạo bóng."
+            },
+            {
+              "en": "Laser writers can print more than one line at once.",
+              "vi": "Máy in laze có thể in nhiều hơn một dòng cùng lúc."
+            },
+            {
+              "en": "Non-impact printers are quiet and very fast.",
+              "vi": "Máy in không đập yên tĩnh và rất nhanh."
+            },
+            {
+              "en": "Print quality matters more than the quantity of pages.",
+              "vi": "Chất lượng bản in quan trọng hơn số lượng trang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Terminals",
+      "description": "Khám phá thiết bị đầu cuối, màn hình hiển thị và các thiết bị vẽ đồ họa.",
+      "lessons": [
+        {
+          "title": "Display Terminals",
+          "goal": "Mô tả các đặc điểm của thiết bị đầu cuối hiển thị và màn hình đơn sắc hay đa sắc.",
+          "tipVi": "Hậu tố -ed trong sophisticated phát âm là /ɪd/. Tính từ ghép như dual-density thường có gạch nối khi đứng trước danh từ.",
+          "vocabulary": [
+            {
+              "word": "establish",
+              "ipa": "/ɪˈstæblɪʃ/",
+              "partOfSpeech": "v.",
+              "meaningVi": "thiết lập",
+              "example": "Engineers establish many remote stations around the central computer.",
+              "exampleVi": "Các kỹ sư thiết lập nhiều trạm từ xa quanh máy tính trung tâm."
+            },
+            {
+              "word": "permanent",
+              "ipa": "/ˈpɜːrmənənt/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "vĩnh viễn, lâu dài",
+              "example": "A permanent record is unnecessary for every interaction.",
+              "exampleVi": "Không cần bản ghi lâu dài cho mọi tương tác."
+            },
+            {
+              "word": "diverse",
+              "ipa": "/daɪˈvɜːrs/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "đa dạng",
+              "example": "Display terminals are diverse and colourful.",
+              "exampleVi": "Các thiết bị hiển thị đa dạng và nhiều màu sắc."
+            },
+            {
+              "word": "sophisticated",
+              "ipa": "/səˈfɪstɪkeɪtɪd/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "phức tạp, tinh vi",
+              "example": "More sophisticated screens can draw continuous lines.",
+              "exampleVi": "Màn hình phức tạp hơn có thể vẽ các đường liên tục."
+            },
+            {
+              "word": "monochromatic",
+              "ipa": "/ˌmɑːnoʊkroʊˈmætɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "đơn sắc",
+              "example": "The simplest screens are monochromatic.",
+              "exampleVi": "Những màn hình đơn giản nhất là màn hình đơn sắc."
+            },
+            {
+              "word": "blink",
+              "ipa": "/blɪŋk/",
+              "partOfSpeech": "v.",
+              "meaningVi": "nhấp nháy",
+              "example": "An abnormal value will blink to catch attention.",
+              "exampleVi": "Một giá trị bất thường sẽ nhấp nháy để thu hút sự chú ý."
+            },
+            {
+              "word": "dual-density",
+              "ipa": "/ˈduːəl ˈdensəti/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "mật độ kép, dày gấp đôi",
+              "example": "Some terminals offer dual-density characters on the screen.",
+              "exampleVi": "Một số thiết bị đầu cuối cho phép ký tự mật độ kép trên màn hình."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Many operators can use the same central computer.",
+              "vi": "Nhiều người vận hành có thể dùng chung một máy tính trung tâm."
+            },
+            {
+              "en": "Display screens are completely silent and save paper.",
+              "vi": "Màn hình hiển thị hoàn toàn yên tĩnh và tiết kiệm giấy."
+            },
+            {
+              "en": "Some screens show each character in a different colour.",
+              "vi": "Một số màn hình hiển thị mỗi ký tự bằng một màu khác nhau."
+            },
+            {
+              "en": "Colour helps us notice an abnormal value quickly.",
+              "vi": "Màu sắc giúp chúng ta nhận ra giá trị bất thường nhanh chóng."
+            }
+          ]
+        },
+        {
+          "title": "Graphics and Plotters",
+          "goal": "Nói về đồ họa trên màn hình và cách máy vẽ tạo ra bản sao lâu dài.",
+          "tipVi": "Virtual là tính từ nên đứng trước danh từ, như virtual reality. Cụm cathode ray tube thường được viết tắt là CRT.",
+          "vocabulary": [
+            {
+              "word": "shape",
+              "ipa": "/ʃeɪp/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hình dạng",
+              "example": "The screen can display any shape you draw.",
+              "exampleVi": "Màn hình có thể hiển thị bất kỳ hình dạng nào bạn vẽ."
+            },
+            {
+              "word": "curve",
+              "ipa": "/kɜːrv/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đường cong",
+              "example": "The plotter can draw a smooth curve.",
+              "exampleVi": "Máy vẽ có thể vẽ một đường cong mượt."
+            },
+            {
+              "word": "plotter",
+              "ipa": "/ˈplɑːtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy vẽ",
+              "example": "A plotter produces permanent copies of graphics output.",
+              "exampleVi": "Máy vẽ tạo ra các bản sao lâu dài của đồ họa đầu ra."
+            },
+            {
+              "word": "tactile",
+              "ipa": "/ˈtæktaɪl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc về xúc giác",
+              "example": "A tactile screen responds to the touch of a finger.",
+              "exampleVi": "Màn hình xúc giác phản hồi khi chạm ngón tay."
+            },
+            {
+              "word": "virtual",
+              "ipa": "/ˈvɜːrtʃuəl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "ảo",
+              "example": "Flight trainers use a virtual environment for practice.",
+              "exampleVi": "Thiết bị huấn luyện bay dùng môi trường ảo để luyện tập."
+            },
+            {
+              "word": "cathode ray tube",
+              "ipa": "/ˈkæθoʊd reɪ tuːb/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ống tia âm cực (CRT)",
+              "example": "A cathode ray tube works like a TV screen.",
+              "exampleVi": "Ống tia âm cực hoạt động giống như màn hình tivi."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Colour graphics emphasize contrast very well.",
+              "vi": "Đồ họa màu nhấn mạnh sự tương phản rất tốt."
+            },
+            {
+              "en": "A pen moves back and forth across the paper.",
+              "vi": "Một chiếc bút di chuyển qua lại trên giấy."
+            },
+            {
+              "en": "Moving graphics are used in flight trainers.",
+              "vi": "Đồ họa chuyển động được dùng trong thiết bị huấn luyện bay."
+            },
+            {
+              "en": "These results are accurate and reasonably fast.",
+              "vi": "Những kết quả này chính xác và khá nhanh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
