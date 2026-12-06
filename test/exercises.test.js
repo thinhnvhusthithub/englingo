@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildLesson, buildReview, checkAnswer, speechScore, blankOut, mulberry32 } from "../public/exercises.js";
-import { normalizeCourse } from "../server/generator.js";
+import { buildLesson, buildReview, checkAnswer, speechScore, blankOut, mulberry32 } from "../exercises.js";
+import { validateCourse, parseCourseText, buildPrompt, slugify } from "../course-format.js";
 import { topic } from "./fixture.js";
 
 test("lesson has intro for every word and valid choices", () => {
@@ -40,11 +40,25 @@ test("blankOut matches whole words only", () => {
 });
 
 test("review mixes completed lessons", () => {
-  const steps = buildReview(topic, [[0, 0], [0, 1]], mulberry32(3));
-  assert.ok(steps.length >= 5);
+  assert.ok(buildReview(topic, [[0, 0], [0, 1]], mulberry32(3)).length >= 5);
 });
 
-test("normalizeCourse drops empty lessons", () => {
-  const c = normalizeCourse({ units: [{ title: " A ", description: "", lessons: [{ title: "x", goal: "", tipVi: "", vocabulary: [{ word: "", meaningVi: "" }], sentences: [] }] }] });
-  assert.equal(c.units.length, 0);
+test("course format: parse fenced JSON from AI and validate", () => {
+  const text = "Đây là khoá học:\n```json\n" + JSON.stringify({ title: "T", level: "B2", description: "d", units: topic.units }) + "\n```";
+  const { course, errors, stats } = validateCourse(parseCourseText(text));
+  assert.deepEqual(errors, []);
+  assert.equal(course.level, "B2");
+  assert.equal(stats.lessons, 1); // lesson 2 has only 2 words -> dropped
+  assert.equal(stats.words, 5);
+});
+
+test("course format: rejects empty / broken input", () => {
+  assert.throws(() => parseCourseText("no json here"));
+  assert.throws(() => parseCourseText('{"title": "x", "units": ['));
+  assert.ok(validateCourse({ title: "x", units: [] }).errors.length);
+});
+
+test("prompt and slug", () => {
+  assert.match(buildPrompt({ title: "Kỹ thuật", level: "B1", units: 6, part: "Chương 1" }), /Chương 1/);
+  assert.equal(slugify("Tiếng Anh chuyên ngành Kỹ thuật"), "tieng-anh-chuyen-nganh-ky-thuat");
 });

@@ -1,22 +1,13 @@
 {
   "name": "englingo",
-  "version": "0.1.0",
-  "description": "Web app học tiếng Anh kiểu Duolingo: tải tài liệu theo chủ đề lên, AI tự soạn chương trình học, có phát âm và gia sư chatbot.",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Web app tĩnh (GitHub Pages) học tiếng Anh kiểu Duolingo: giảng viên đăng giáo trình, sinh viên học theo lộ trình.",
   "type": "module",
-  "main": "server/index.js",
   "scripts": {
-    "start": "node --env-file-if-exists=.env server/index.js",
-    "dev": "node --env-file-if-exists=.env --watch server/index.js",
-    "test": "node --test test/*.test.js"
+    "index": "node tools/build-index.mjs",
+    "test": "node --test test/*.test.js",
+    "start": "node tools/build-index.mjs && python3 -m http.server 8000"
   },
-  "engines": {
-    "node": ">=20"
-  },
-  "license": "MIT",
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.17.0",
-    "express": "^5.3.0",
-    "mammoth": "^1.13.1",
-    "multer": "^2.5.0"
-  }
+  "license": "MIT"
 }

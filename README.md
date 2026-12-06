@@ -1,97 +1,53 @@
-# 🦉 EngLingo – Học tiếng Anh theo chủ đề với AI
+# 🦉 EngLingo – Học tiếng Anh theo giáo trình, kiểu Duolingo
 
-Web app học tiếng Anh kiểu Duolingo. Người dùng **tải lên sách / giáo trình / tài liệu tiếng Anh theo chủ đề**,
-AI (Claude) sẽ đọc và **tự soạn thành lộ trình học** gồm các Unit → Lesson. Mỗi chủ đề được **lưu vào thư viện chung**
-để nhiều học viên khác cùng học lại.
+Web app **miễn phí, không cần máy chủ**, chạy trên GitHub Pages.
 
-## Tính năng
+- **Giảng viên** đăng giáo trình (PDF, Word…). AI trên claude.ai (bản miễn phí) soạn thành lộ trình bài học, trang web kiểm tra và cho học thử, rồi giảng viên tải file khoá học lên GitHub.
+- **Sinh viên** mở link và học: lộ trình Unit → Lesson, 5 tim mỗi bài, XP, chuỗi ngày học, 8 dạng bài tập (thẻ từ mới, chọn nghĩa, nghe chọn từ, điền chỗ trống, xếp chữ thành câu, luyện nói, nối cặp…), sổ từ vựng có phát âm.
 
-| | |
-|---|---|
-| 📤 **Tạo chủ đề từ tài liệu** | Tải PDF, DOCX, TXT, MD (≤ 20 MB) hoặc dán văn bản. Chọn trình độ (A2–C1) và số unit. AI soạn trong 1–4 phút. |
-| 🗺️ **Lộ trình kiểu Duolingo** | Unit nhiều màu, bài học mở khoá lần lượt, sao theo độ chính xác, XP, chuỗi ngày học 🔥, 5 tim ❤️ mỗi bài, câu sai được hỏi lại cuối bài. |
-| 🧩 **8 dạng bài tập** | Thẻ từ mới · chọn nghĩa · chọn từ theo nghĩa · nghe và chọn · điền chỗ trống · xếp chữ thành câu (dịch Việt→Anh) · luyện nói · nối cặp. |
-| 🔊 **Phát âm giọng AI chuẩn** | Mỗi từ / câu đều có nút nghe thường và nghe chậm 🐢. Dùng OpenAI TTS (nếu có khoá) và cache lại cho mọi người; nếu không, dùng giọng neural en‑US có sẵn trong trình duyệt. |
-| 🎤 **Chấm phát âm** | Nhận diện giọng nói (Chrome/Edge), tô màu từ đọc đúng/sai, đạt khi khớp ≥ 70%. |
-| 💬 **Gia sư chatbot** | Hỏi đáp, sửa câu, luyện hội thoại nhập vai theo đúng từ vựng của chủ đề và bài đang học. |
-| 📒 **Sổ từ vựng** | IPA, từ loại, nghĩa tiếng Việt, câu ví dụ, mẹo ngữ pháp từng bài. |
-| 🔁 **Ôn tập** | Trộn từ của các bài đã học. |
+Phát âm dùng giọng đọc AI có sẵn trong trình duyệt (tốt nhất trên **Edge** và **Chrome**). Chấm phát âm cần Chrome hoặc Edge. Tiến độ học lưu trên trình duyệt của từng sinh viên.
 
-## Chạy trên máy
+## Bật web lần đầu (chủ repo, làm 1 lần)
 
-Cần Node.js ≥ 20.6.
+1. Vào repo trên GitHub → **Settings** → **Pages**.
+2. Ở mục **Build and deployment → Source**, chọn **GitHub Actions**.
+3. Vào tab **Actions** → **Đăng web lên GitHub Pages** → **Run workflow**.
+4. Sau khoảng 1 phút, web có ở địa chỉ `https://<tên-tài-khoản>.github.io/englingo/`. Gửi link này cho sinh viên.
 
-```bash
-git clone <repo-url> englingo && cd englingo
-```
+## Giảng viên đăng giáo trình (ví dụ: Tiếng Anh chuyên ngành Kỹ thuật)
 
-```bash
-npm install
-```
+Mở web → **Dành cho giảng viên** và làm theo 3 bước trên trang:
 
-```bash
-cp .env.example .env
-```
+1. Nhập tên khoá, trình độ, số unit → **Sao chép lời nhắc** → mở **claude.ai**, đính kèm file giáo trình, dán lời nhắc rồi gửi.
+2. Copy khối JSON mà AI trả về và dán vào trang → **Kiểm tra & thêm vào khoá** → **Học thử ngay** để xem trước.
+   Với sách dày, soạn nhiều lần, mỗi lần một phần (ví dụ "Chương 1 đến 4"), rồi dán nối từng phần.
+3. **Tải file khoá học** → **Mở trang tải lên GitHub** → kéo file vào → **Commit changes**.
+   Sau 1–2 phút, khoá học hiện trên trang chủ cho mọi sinh viên.
 
-Mở `.env`, điền `ANTHROPIC_API_KEY` (tạo tại https://console.anthropic.com). Có thể thêm `OPENAI_API_KEY` để có giọng đọc AI cao cấp.
+Muốn có thêm giảng viên đăng bài: chủ repo vào **Settings → Collaborators** và thêm tài khoản GitHub của họ.
+Muốn sửa hoặc xoá khoá học: vào thư mục `courses/` trên GitHub.
 
-```bash
-npm start
-```
-
-Mở http://localhost:3000.
-
-## Tạo học phần "Tiếng Anh chuyên ngành Kỹ thuật"
-
-1. Vào **＋ Tạo chủ đề mới**.
-2. Tên chủ đề: `Tiếng Anh chuyên ngành Kỹ thuật` (hoặc tách nhỏ: *Cơ khí*, *Điện – Điện tử*, *Xây dựng*…).
-3. Trình độ: thường **B1** cho sinh viên năm 2–3; chọn **8–12 unit** nếu tải cả cuốn giáo trình.
-4. Tải file giáo trình (PDF/DOCX). Ghi chú cho AI, ví dụ: *"Tập trung thuật ngữ cơ khí, học viên là sinh viên kỹ thuật"*.
-5. Bấm **✨ Soạn khoá học bằng AI** – khi xong, chủ đề xuất hiện trong thư viện cho mọi người.
-
-> Mẹo: sách dày nên tách mỗi phần/chương thành một chủ đề riêng — AI bám nội dung sát hơn và bài học không bị quá tải.
-
-## Triển khai lên Internet
-
-- **Render.com**: kết nối repo GitHub, Render tự đọc `render.yaml` (có ổ đĩa lưu chủ đề). Điền `ANTHROPIC_API_KEY` (và `OPENAI_API_KEY` nếu dùng).
-- **Docker**:
-
-```bash
-docker build -t englingo .
-```
-
-```bash
-docker run -p 3000:3000 -e ANTHROPIC_API_KEY=... -v englingo-data:/data englingo
-```
-
-Chủ đề được lưu thành các file JSON trong `DATA_DIR` (mặc định `./data/topics`). Hãy sao lưu thư mục này.
-
-## Cấu trúc mã
+## Cấu trúc
 
 ```
-server/
-  index.js      API: thư viện chủ đề, tải tài liệu, TTS, gia sư (SSE)
-  generator.js  Claude đọc tài liệu → khung khoá học (JSON có schema)
-  tutor.js      Gia sư chatbot theo chủ đề
-  tts.js        Phát âm AI + cache mp3
-  store.js      Lưu chủ đề dạng JSON
-public/
-  index.html, styles.css, app.js   Giao diện (không cần build)
-  exercises.js  Sinh 8 dạng bài tập từ từ vựng + câu mẫu
-test/           node --test
+index.html, styles.css, app.js   Giao diện (không cần build)
+exercises.js                     Sinh bài tập từ từ vựng + câu mẫu
+course-format.js                 Lời nhắc cho AI + kiểm tra file khoá học
+courses/*.json                   Các khoá học (mỗi file một khoá)
+tools/build-index.mjs            Tạo courses/index.json
+.github/workflows/pages.yml      Tự kiểm thử và đăng web mỗi lần có thay đổi
 ```
 
-AI chỉ cần soạn **từ vựng + câu mẫu + mẹo** cho mỗi bài; các dạng bài tập được sinh tự động ở trình duyệt,
-nên mỗi lần học lại là một thứ tự câu hỏi mới và chi phí AI chỉ phát sinh một lần cho mỗi chủ đề.
-
-Tiến độ học (XP, chuỗi ngày, bài đã xong) lưu trên trình duyệt của từng học viên.
-
-## Lệnh
+Chạy thử trên máy (cần Node.js và Python 3):
 
 ```bash
 npm test
 ```
 
-## Giấy phép
+```bash
+npm start
+```
 
-MIT
+Rồi mở http://localhost:8000.
+
+Bản có máy chủ Node.js (tự gọi Claude API, cần khoá API trả phí) vẫn còn trong lịch sử git, ở commit đầu tiên.
