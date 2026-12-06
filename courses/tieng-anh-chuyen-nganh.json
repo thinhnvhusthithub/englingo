@@ -1,0 +1,2910 @@
+{
+  "title": "Tiếng Anh chuyên ngành",
+  "level": "C1",
+  "description": "Khoá học tiếng Anh chuyên ngành cơ khí – điện – tự động hóa, giúp sinh viên nắm thuật ngữ, cấu trúc ngữ pháp kỹ thuật và đọc hiểu tài liệu chuyên ngành.",
+  "units": [
+    {
+      "title": "Mechanical Components and Machines",
+      "description": "Làm quen với các chi tiết máy, bộ phận chức năng và máy công cụ cơ bản trong cơ khí.",
+      "lessons": [
+        {
+          "title": "Basic Machine Elements",
+          "goal": "Gọi tên và mô tả các chi tiết kết cấu và chi tiết ghép nối cơ bản của máy.",
+          "tipVi": "Dùng mẫu ‘is/are + used to + V’ hoặc mệnh đề quan hệ để mô tả chi tiết máy, ví dụ: the shaft which transmits torque.",
+          "vocabulary": [
+            {
+              "word": "mechanical component",
+              "ipa": "/məˈkænɪkəl kəmˈpoʊnənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chi tiết máy",
+              "example": "A mechanical component is a basic part of a machine.",
+              "exampleVi": "Chi tiết máy là một bộ phận cơ bản của máy."
+            },
+            {
+              "word": "shaft",
+              "ipa": "/ʃæft/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trục",
+              "example": "The motor turns the shaft at high speed.",
+              "exampleVi": "Động cơ làm trục quay với tốc độ cao."
+            },
+            {
+              "word": "bearing",
+              "ipa": "/ˈberɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ổ trục, vòng bi",
+              "example": "A worn bearing can make the machine noisy.",
+              "exampleVi": "Ổ trục bị mòn có thể làm máy ồn."
+            },
+            {
+              "word": "frame",
+              "ipa": "/freɪm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khung máy",
+              "example": "The steel frame supports the whole machine.",
+              "exampleVi": "Khung thép nâng đỡ toàn bộ máy."
+            },
+            {
+              "word": "bolt",
+              "ipa": "/boʊlt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bu lông",
+              "example": "Tighten each bolt with a wrench.",
+              "exampleVi": "Siết từng bu lông bằng cờ lê."
+            },
+            {
+              "word": "nut",
+              "ipa": "/nʌt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đai ốc",
+              "example": "Screw the nut onto the end of the bolt.",
+              "exampleVi": "Vặn đai ốc vào đầu bu lông."
+            },
+            {
+              "word": "screw",
+              "ipa": "/skruː/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vít",
+              "example": "Use a screw to fix the cover to the housing.",
+              "exampleVi": "Dùng vít để cố định nắp vào vỏ máy."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Structural components include shafts, bearings and frames.",
+              "vi": "Chi tiết kết cấu gồm trục, ổ trục và khung."
+            },
+            {
+              "en": "Fastening components hold the parts of a machine together.",
+              "vi": "Chi tiết ghép nối giữ các bộ phận của máy lại với nhau."
+            },
+            {
+              "en": "A bolt and a nut are used as a pair.",
+              "vi": "Bu lông và đai ốc được dùng thành một cặp."
+            },
+            {
+              "en": "The bearing is installed at the end of the shaft.",
+              "vi": "Ổ trục được lắp ở đầu trục."
+            },
+            {
+              "en": "Each mechanical component has a specific function.",
+              "vi": "Mỗi chi tiết máy có một chức năng riêng."
+            }
+          ]
+        },
+        {
+          "title": "Functional Components",
+          "goal": "Mô tả chức năng của bánh răng, lò xo, cam, ly hợp, phanh và khớp nối.",
+          "tipVi": "Dạng so sánh nhất dùng the + adj-est hoặc the most + adj dài: the most important part of the system.",
+          "vocabulary": [
+            {
+              "word": "gear",
+              "ipa": "/ɡɪr/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bánh răng",
+              "example": "A gear transmits torque from one shaft to another.",
+              "exampleVi": "Bánh răng truyền mô-men từ trục này sang trục khác."
+            },
+            {
+              "word": "spring",
+              "ipa": "/sprɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lò xo",
+              "example": "A spring stores energy when it is compressed.",
+              "exampleVi": "Lò xo tích trữ năng lượng khi bị nén."
+            },
+            {
+              "word": "cam",
+              "ipa": "/kæm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cam",
+              "example": "The cam converts rotary motion into linear motion.",
+              "exampleVi": "Cam biến chuyển động quay thành chuyển động thẳng."
+            },
+            {
+              "word": "clutch",
+              "ipa": "/klʌtʃ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ly hợp",
+              "example": "The clutch connects the engine to the gearbox.",
+              "exampleVi": "Ly hợp nối động cơ với hộp số."
+            },
+            {
+              "word": "brake",
+              "ipa": "/breɪk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phanh",
+              "example": "The brake slows the wheel down safely.",
+              "exampleVi": "Phanh làm bánh xe chậm lại một cách an toàn."
+            },
+            {
+              "word": "coupling",
+              "ipa": "/ˈkʌplɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khớp nối",
+              "example": "A coupling joins two rotating shafts together.",
+              "exampleVi": "Khớp nối ghép hai trục quay lại với nhau."
+            },
+            {
+              "word": "torque",
+              "ipa": "/tɔːrk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mô-men xoắn",
+              "example": "The gearbox increases the torque of the motor.",
+              "exampleVi": "Hộp số làm tăng mô-men xoắn của động cơ."
+            },
+            {
+              "word": "friction",
+              "ipa": "/ˈfrɪkʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ma sát",
+              "example": "Oil reduces friction between moving parts.",
+              "exampleVi": "Dầu làm giảm ma sát giữa các bộ phận chuyển động."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Gears transmit torque and control speed.",
+              "vi": "Bánh răng truyền mô-men và điều khiển tốc độ."
+            },
+            {
+              "en": "Springs absorb shock and store energy.",
+              "vi": "Lò xo hấp thụ chấn động và tích trữ năng lượng."
+            },
+            {
+              "en": "The brake uses friction to stop the wheel.",
+              "vi": "Phanh dùng ma sát để dừng bánh xe."
+            },
+            {
+              "en": "A clutch connects and disconnects two shafts.",
+              "vi": "Ly hợp nối và ngắt hai trục."
+            },
+            {
+              "en": "Couplings connect rotating parts in a machine.",
+              "vi": "Khớp nối nối các bộ phận quay trong máy."
+            }
+          ]
+        },
+        {
+          "title": "Machine Tools",
+          "goal": "Nhận biết các máy công cụ và mô tả cách chúng gia công chi tiết.",
+          "tipVi": "Mệnh đề quan hệ với which thay cho vật: The lathe which rotates the workpiece is old. Dùng who cho người vận hành.",
+          "vocabulary": [
+            {
+              "word": "machine tool",
+              "ipa": "/məˈʃiːn tuːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy công cụ",
+              "example": "A machine tool shapes metal by removing material.",
+              "exampleVi": "Máy công cụ tạo hình kim loại bằng cách lấy bớt vật liệu."
+            },
+            {
+              "word": "lathe",
+              "ipa": "/leɪð/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy tiện",
+              "example": "The lathe rotates the workpiece against a cutting tool.",
+              "exampleVi": "Máy tiện quay phôi tiếp xúc với dao cắt."
+            },
+            {
+              "word": "milling machine",
+              "ipa": "/ˈmɪlɪŋ məˌʃiːn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy phay",
+              "example": "The milling machine uses a rotating cutter to shape metal.",
+              "exampleVi": "Máy phay dùng dao quay để tạo hình kim loại."
+            },
+            {
+              "word": "drilling machine",
+              "ipa": "/ˈdrɪlɪŋ məˌʃiːn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy khoan",
+              "example": "The drilling machine makes round holes in steel plates.",
+              "exampleVi": "Máy khoan tạo các lỗ tròn trên tấm thép."
+            },
+            {
+              "word": "grinding machine",
+              "ipa": "/ˈɡraɪndɪŋ məˌʃiːn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy mài",
+              "example": "A grinding machine gives the surface a smooth finish.",
+              "exampleVi": "Máy mài giúp bề mặt nhẵn bóng."
+            },
+            {
+              "word": "workpiece",
+              "ipa": "/ˈwɜːrkpiːs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phôi, chi tiết gia công",
+              "example": "Clamp the workpiece firmly before you start cutting.",
+              "exampleVi": "Kẹp chặt phôi trước khi bắt đầu cắt."
+            },
+            {
+              "word": "hydraulic",
+              "ipa": "/haɪˈdrɔːlɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc thủy lực",
+              "example": "The hydraulic system powers the press.",
+              "exampleVi": "Hệ thống thủy lực cấp lực cho máy ép."
+            },
+            {
+              "word": "automated",
+              "ipa": "/ˈɔːtəˌmeɪtɪd/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tự động hóa",
+              "example": "Many automated machines are controlled by CNC.",
+              "exampleVi": "Nhiều máy tự động được điều khiển bằng CNC."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The operator fixes the workpiece on the lathe.",
+              "vi": "Người vận hành cố định phôi lên máy tiện."
+            },
+            {
+              "en": "CNC machines are controlled by computers.",
+              "vi": "Máy CNC được điều khiển bằng máy tính."
+            },
+            {
+              "en": "The milling machine removes material with a rotating cutter.",
+              "vi": "Máy phay lấy bớt vật liệu bằng dao quay."
+            },
+            {
+              "en": "A hydraulic press needs regular inspection.",
+              "vi": "Máy ép thủy lực cần được kiểm tra định kỳ."
+            },
+            {
+              "en": "Automated machines work faster than manual ones.",
+              "vi": "Máy tự động chạy nhanh hơn máy thủ công."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Engineering Materials",
+      "description": "Học từ vựng về kim loại, tính chất cơ học, xử lý nhiệt và vật liệu kỹ thuật điện.",
+      "lessons": [
+        {
+          "title": "Metals and Alloys",
+          "goal": "Phân biệt kim loại đen, kim loại màu và các hợp kim thông dụng.",
+          "tipVi": "Dùng ‘be made of’ khi nói vật liệu cấu tạo nên vật: The valve body is made of brass.",
+          "vocabulary": [
+            {
+              "word": "alloy",
+              "ipa": "/ˈælɔɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hợp kim",
+              "example": "Steel is an alloy of iron and carbon.",
+              "exampleVi": "Thép là hợp kim của sắt và cacbon."
+            },
+            {
+              "word": "ferrous metals",
+              "ipa": "/ˈferəs ˈmetlz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kim loại đen",
+              "example": "Most ferrous metals contain iron.",
+              "exampleVi": "Hầu hết kim loại đen đều chứa sắt."
+            },
+            {
+              "word": "non-ferrous metals",
+              "ipa": "/nɑːn ˈferəs ˈmetlz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kim loại màu",
+              "example": "Copper and aluminium are non-ferrous metals.",
+              "exampleVi": "Đồng và nhôm là kim loại màu."
+            },
+            {
+              "word": "aluminium",
+              "ipa": "/ˌæljəˈmɪniəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhôm",
+              "example": "Aircraft parts are often made of aluminium.",
+              "exampleVi": "Các bộ phận máy bay thường được làm bằng nhôm."
+            },
+            {
+              "word": "copper",
+              "ipa": "/ˈkɑːpər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đồng",
+              "example": "Electric wiring is usually made of copper.",
+              "exampleVi": "Dây điện thường được làm bằng đồng."
+            },
+            {
+              "word": "brass",
+              "ipa": "/bræs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đồng thau",
+              "example": "The valve body is made of brass.",
+              "exampleVi": "Thân van được làm bằng đồng thau."
+            },
+            {
+              "word": "carbon",
+              "ipa": "/ˈkɑːrbən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cacbon",
+              "example": "Cast iron contains more carbon than mild steel.",
+              "exampleVi": "Gang chứa nhiều cacbon hơn thép mềm."
+            },
+            {
+              "word": "corrosion",
+              "ipa": "/kəˈroʊʒən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự ăn mòn",
+              "example": "Paint protects steel from corrosion.",
+              "exampleVi": "Sơn bảo vệ thép khỏi sự ăn mòn."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Brass is an alloy of copper and zinc.",
+              "vi": "Đồng thau là hợp kim của đồng và kẽm."
+            },
+            {
+              "en": "Aluminium is light and resists corrosion well.",
+              "vi": "Nhôm nhẹ và chống ăn mòn tốt."
+            },
+            {
+              "en": "Steel is an iron-carbon alloy.",
+              "vi": "Thép là hợp kim sắt-cacbon."
+            },
+            {
+              "en": "Ferrous metals contain iron, but non-ferrous metals do not.",
+              "vi": "Kim loại đen chứa sắt, còn kim loại màu thì không."
+            },
+            {
+              "en": "Copper is highly conductive and very ductile.",
+              "vi": "Đồng dẫn điện rất tốt và rất dẻo."
+            }
+          ]
+        },
+        {
+          "title": "Mechanical Properties",
+          "goal": "Mô tả tính chất cơ học của vật liệu như độ dẻo, độ giòn và độ bền.",
+          "tipVi": "Danh từ đuôi -ness chỉ tính chất: hard → hardness, stiff → stiffness, tough → toughness.",
+          "vocabulary": [
+            {
+              "word": "ductile",
+              "ipa": "/ˈdʌktl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "dễ kéo sợi, dẻo",
+              "example": "Copper is ductile, so it can be drawn into wire.",
+              "exampleVi": "Đồng có tính dẻo nên có thể kéo thành dây."
+            },
+            {
+              "word": "brittle",
+              "ipa": "/ˈbrɪtl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "giòn",
+              "example": "Glass is brittle and breaks without bending.",
+              "exampleVi": "Thủy tinh giòn và vỡ mà không bị uốn."
+            },
+            {
+              "word": "malleable",
+              "ipa": "/ˈmæliəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "dễ dát mỏng",
+              "example": "Gold is so malleable that it can be hammered into foil.",
+              "exampleVi": "Vàng dễ dát mỏng đến mức có thể rèn thành lá."
+            },
+            {
+              "word": "hardness",
+              "ipa": "/ˈhɑːrdnəs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ cứng",
+              "example": "Engineers test the hardness of the steel before use.",
+              "exampleVi": "Kỹ sư kiểm tra độ cứng của thép trước khi dùng."
+            },
+            {
+              "word": "stiffness",
+              "ipa": "/ˈstɪfnəs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ cứng vững",
+              "example": "A beam needs high stiffness to avoid bending.",
+              "exampleVi": "Dầm cần độ cứng vững cao để tránh bị uốn."
+            },
+            {
+              "word": "toughness",
+              "ipa": "/ˈtʌfnəs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ dai",
+              "example": "Good toughness helps a part survive sudden impacts.",
+              "exampleVi": "Độ dai tốt giúp chi tiết chịu được va đập đột ngột."
+            },
+            {
+              "word": "durable",
+              "ipa": "/ˈdʊrəbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "bền, lâu hỏng",
+              "example": "Aluminium is light and durable.",
+              "exampleVi": "Nhôm nhẹ và bền."
+            },
+            {
+              "word": "strength",
+              "ipa": "/streŋkθ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ bền, cường độ",
+              "example": "Tensile strength is the maximum pulling force a material can bear.",
+              "exampleVi": "Độ bền kéo là lực kéo lớn nhất mà vật liệu chịu được."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Ductile metals can be stretched into thin wires.",
+              "vi": "Kim loại dẻo có thể được kéo thành sợi mảnh."
+            },
+            {
+              "en": "Brittle materials break suddenly under load.",
+              "vi": "Vật liệu giòn bị vỡ đột ngột khi chịu tải."
+            },
+            {
+              "en": "Steel has high strength and good toughness.",
+              "vi": "Thép có độ bền cao và độ dai tốt."
+            },
+            {
+              "en": "Engineers choose durable materials for heavy machines.",
+              "vi": "Kỹ sư chọn vật liệu bền cho các máy hạng nặng."
+            },
+            {
+              "en": "Malleable metals can be hammered into thin sheets.",
+              "vi": "Kim loại dễ dát có thể được rèn thành tấm mỏng."
+            }
+          ]
+        },
+        {
+          "title": "Heat Treatment and Machining",
+          "goal": "Nói về các phương pháp xử lý nhiệt và gia công kim loại.",
+          "tipVi": "Mô tả quy trình bằng câu bị động: The steel is heated and then quenched in oil.",
+          "vocabulary": [
+            {
+              "word": "anneal",
+              "ipa": "/əˈniːl/",
+              "partOfSpeech": "v.",
+              "meaningVi": "ủ (kim loại)",
+              "example": "Workers anneal the steel to make it softer.",
+              "exampleVi": "Công nhân ủ thép để làm nó mềm hơn."
+            },
+            {
+              "word": "quench",
+              "ipa": "/kwentʃ/",
+              "partOfSpeech": "v.",
+              "meaningVi": "tôi (nhúng nguội nhanh)",
+              "example": "Always quench the hot steel in oil to harden it.",
+              "exampleVi": "Luôn tôi thép nóng trong dầu để làm cứng nó."
+            },
+            {
+              "word": "temper",
+              "ipa": "/ˈtempər/",
+              "partOfSpeech": "v.",
+              "meaningVi": "ram (giảm giòn sau khi tôi)",
+              "example": "After quenching, we temper the steel to reduce brittleness.",
+              "exampleVi": "Sau khi tôi, ta ram thép để giảm độ giòn."
+            },
+            {
+              "word": "harden",
+              "ipa": "/ˈhɑːrdn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "làm cứng",
+              "example": "Heat treatment can harden the surface of a gear.",
+              "exampleVi": "Xử lý nhiệt có thể làm cứng bề mặt bánh răng."
+            },
+            {
+              "word": "deform",
+              "ipa": "/dɪˈfɔːrm/",
+              "partOfSpeech": "v.",
+              "meaningVi": "làm biến dạng",
+              "example": "Too much force will deform the metal permanently.",
+              "exampleVi": "Lực quá lớn sẽ làm kim loại biến dạng vĩnh viễn."
+            },
+            {
+              "word": "grind",
+              "ipa": "/ɡraɪnd/",
+              "partOfSpeech": "v.",
+              "meaningVi": "mài",
+              "example": "Use a wheel to grind the edge smooth.",
+              "exampleVi": "Dùng đá mài để mài cạnh cho nhẵn."
+            },
+            {
+              "word": "plane",
+              "ipa": "/pleɪn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "bào",
+              "example": "A machine can plane a flat surface on metal.",
+              "exampleVi": "Máy có thể bào ra một bề mặt phẳng trên kim loại."
+            },
+            {
+              "word": "drill",
+              "ipa": "/drɪl/",
+              "partOfSpeech": "v.",
+              "meaningVi": "khoan",
+              "example": "You need to drill a hole in the plate first.",
+              "exampleVi": "Trước tiên bạn cần khoan một lỗ trên tấm."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The steel is heated and then quenched in oil.",
+              "vi": "Thép được nung nóng rồi tôi trong dầu."
+            },
+            {
+              "en": "Tempering makes hardened steel less brittle.",
+              "vi": "Ram làm thép đã tôi bớt giòn."
+            },
+            {
+              "en": "Annealing softens metal so that it can be machined.",
+              "vi": "Ủ làm kim loại mềm để có thể gia công."
+            },
+            {
+              "en": "The part is ground to a smooth finish.",
+              "vi": "Chi tiết được mài đến khi bề mặt nhẵn."
+            },
+            {
+              "en": "A hole is drilled in the plate.",
+              "vi": "Một lỗ được khoan trên tấm."
+            }
+          ]
+        },
+        {
+          "title": "Electrical Materials and Plastics",
+          "goal": "Phân biệt vật liệu dẫn điện, cách điện, chất dẻo và vật liệu composite.",
+          "tipVi": "Dùng ‘be used for + V-ing/noun’ khi nói công dụng: Thermosetting plastics are used for making electrical insulation.",
+          "vocabulary": [
+            {
+              "word": "conductor",
+              "ipa": "/kənˈdʌktər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vật dẫn điện",
+              "example": "Copper is a good conductor of electricity.",
+              "exampleVi": "Đồng là vật dẫn điện tốt."
+            },
+            {
+              "word": "insulator",
+              "ipa": "/ˈɪnsəˌleɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vật cách điện",
+              "example": "Mica is a good insulator for electrical parts.",
+              "exampleVi": "Mica là vật cách điện tốt cho các bộ phận điện."
+            },
+            {
+              "word": "conductivity",
+              "ipa": "/ˌkɑːndʌkˈtɪvəti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "độ dẫn điện",
+              "example": "Metals with high conductivity carry current easily.",
+              "exampleVi": "Kim loại có độ dẫn điện cao truyền dòng điện dễ dàng."
+            },
+            {
+              "word": "insulation",
+              "ipa": "/ˌɪnsəˈleɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lớp cách điện",
+              "example": "Wires are covered with insulation for safety.",
+              "exampleVi": "Dây điện được bọc lớp cách điện để an toàn."
+            },
+            {
+              "word": "thermoplastic",
+              "ipa": "/ˌθɜːrmoʊˈplæstɪk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhựa nhiệt dẻo",
+              "example": "Each thermoplastic can be melted and molded again.",
+              "exampleVi": "Mỗi loại nhựa nhiệt dẻo có thể được nấu chảy và đúc lại."
+            },
+            {
+              "word": "thermosetting plastic",
+              "ipa": "/ˈθɜːrmoʊˌsetɪŋ ˈplæstɪk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhựa nhiệt rắn",
+              "example": "Engineers use thermosetting plastic for electrical parts.",
+              "exampleVi": "Kỹ sư dùng nhựa nhiệt rắn cho các bộ phận điện."
+            },
+            {
+              "word": "composite materials",
+              "ipa": "/kəmˈpɑːzɪt məˈtɪriəlz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vật liệu composite",
+              "example": "Many aircraft parts are made of composite materials.",
+              "exampleVi": "Nhiều bộ phận máy bay được làm từ vật liệu composite."
+            },
+            {
+              "word": "nylon",
+              "ipa": "/ˈnaɪlɑːn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ni-lông (nylon)",
+              "example": "Gears made of nylon are quiet and light.",
+              "exampleVi": "Bánh răng làm bằng nylon êm và nhẹ."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A conductor allows electric current to flow easily.",
+              "vi": "Vật dẫn cho dòng điện chạy qua dễ dàng."
+            },
+            {
+              "en": "An insulator stops current from flowing.",
+              "vi": "Vật cách điện ngăn không cho dòng điện chạy."
+            },
+            {
+              "en": "Thermoplastics can be melted and molded again.",
+              "vi": "Nhựa nhiệt dẻo có thể được nấu chảy và đúc lại."
+            },
+            {
+              "en": "Composite materials combine strength with low weight.",
+              "vi": "Vật liệu composite kết hợp độ bền với trọng lượng nhẹ."
+            },
+            {
+              "en": "Nylon is used to make gears and casings.",
+              "vi": "Nylon được dùng để làm bánh răng và vỏ máy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Heat Engines",
+      "description": "Tìm hiểu các loại động cơ nhiệt, bộ phận chính và chu trình bốn kỳ.",
+      "lessons": [
+        {
+          "title": "Types of Engines",
+          "goal": "Gọi tên các loại động cơ nhiệt và các khái niệm năng lượng liên quan.",
+          "tipVi": "Danh từ ghép gồm Noun + Noun, danh từ chính đứng sau: combustion engine, fossil fuel.",
+          "vocabulary": [
+            {
+              "word": "heat engine",
+              "ipa": "/hiːt ˈendʒɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ nhiệt",
+              "example": "A heat engine converts thermal energy into mechanical work.",
+              "exampleVi": "Động cơ nhiệt biến nhiệt năng thành công cơ học."
+            },
+            {
+              "word": "combustion engine",
+              "ipa": "/kəmˈbʌstʃən ˈendʒɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ đốt trong",
+              "example": "An internal combustion engine burns fuel inside a cylinder.",
+              "exampleVi": "Động cơ đốt trong đốt nhiên liệu bên trong xi lanh."
+            },
+            {
+              "word": "jet engine",
+              "ipa": "/dʒet ˈendʒɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ phản lực",
+              "example": "A jet engine pushes an aircraft forward with hot gas.",
+              "exampleVi": "Động cơ phản lực đẩy máy bay tiến lên bằng khí nóng."
+            },
+            {
+              "word": "rocket engine",
+              "ipa": "/ˈrɑːkɪt ˈendʒɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ tên lửa",
+              "example": "A rocket engine carries both fuel and oxidizer.",
+              "exampleVi": "Động cơ tên lửa mang theo cả nhiên liệu và chất oxy hóa."
+            },
+            {
+              "word": "fuel",
+              "ipa": "/ˈfjuːəl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhiên liệu",
+              "example": "Diesel is a fuel used in trucks and ships.",
+              "exampleVi": "Dầu diesel là nhiên liệu dùng cho xe tải và tàu thủy."
+            },
+            {
+              "word": "fossil fuel",
+              "ipa": "/ˈfɑːsl ˈfjuːəl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhiên liệu hóa thạch",
+              "example": "Burning fossil fuel releases carbon dioxide.",
+              "exampleVi": "Đốt nhiên liệu hóa thạch thải ra khí cacbonic."
+            },
+            {
+              "word": "thermal energy",
+              "ipa": "/ˈθɜːrml ˈenərdʒi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhiệt năng",
+              "example": "The heat source produces thermal energy for the engine.",
+              "exampleVi": "Nguồn nhiệt tạo ra nhiệt năng cho động cơ."
+            },
+            {
+              "word": "working substance",
+              "ipa": "/ˈwɜːrkɪŋ ˈsʌbstəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "môi chất công tác",
+              "example": "The working substance is usually a gas or a liquid.",
+              "exampleVi": "Môi chất công tác thường là chất khí hoặc chất lỏng."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A heat engine converts thermal energy into work.",
+              "vi": "Động cơ nhiệt biến nhiệt năng thành công."
+            },
+            {
+              "en": "The working substance moves from a hot state to a cold one.",
+              "vi": "Môi chất công tác chuyển từ trạng thái nóng sang trạng thái lạnh."
+            },
+            {
+              "en": "Most vehicles run on fossil fuel.",
+              "vi": "Hầu hết phương tiện chạy bằng nhiên liệu hóa thạch."
+            },
+            {
+              "en": "Jet engines and rocket engines are heat engines.",
+              "vi": "Động cơ phản lực và động cơ tên lửa đều là động cơ nhiệt."
+            },
+            {
+              "en": "Some thermal energy is lost to the surroundings.",
+              "vi": "Một phần nhiệt năng bị thất thoát ra môi trường xung quanh."
+            }
+          ]
+        },
+        {
+          "title": "Engine Parts",
+          "goal": "Nhận biết và mô tả vị trí các bộ phận chính của động cơ.",
+          "tipVi": "Dùng câu bị động để nói vị trí lắp: The cylinder head is bolted to the cylinder block.",
+          "vocabulary": [
+            {
+              "word": "combustion chamber",
+              "ipa": "/kəmˈbʌstʃən ˈtʃeɪmbər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "buồng đốt",
+              "example": "Fuel burns inside the combustion chamber.",
+              "exampleVi": "Nhiên liệu cháy bên trong buồng đốt."
+            },
+            {
+              "word": "cylinder block",
+              "ipa": "/ˈsɪlɪndər blɑːk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thân máy, block xi lanh",
+              "example": "The cylinder block holds the pistons and cylinders.",
+              "exampleVi": "Thân máy chứa các piston và xi lanh."
+            },
+            {
+              "word": "cylinder head",
+              "ipa": "/ˈsɪlɪndər hed/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nắp máy",
+              "example": "The cylinder head covers the top of the cylinders.",
+              "exampleVi": "Nắp máy che phía trên các xi lanh."
+            },
+            {
+              "word": "crankshaft",
+              "ipa": "/ˈkræŋkʃæft/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trục khuỷu",
+              "example": "The crankshaft turns the up-and-down motion into rotation.",
+              "exampleVi": "Trục khuỷu biến chuyển động lên xuống thành chuyển động quay."
+            },
+            {
+              "word": "camshaft",
+              "ipa": "/ˈkæmʃæft/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trục cam",
+              "example": "The camshaft opens and closes the valves.",
+              "exampleVi": "Trục cam đóng mở các van."
+            },
+            {
+              "word": "crankcase",
+              "ipa": "/ˈkræŋkkeɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "các-te",
+              "example": "Oil is stored in the crankcase at the bottom.",
+              "exampleVi": "Dầu được chứa trong các-te ở phía dưới."
+            },
+            {
+              "word": "intake valve",
+              "ipa": "/ˈɪnteɪk vælv/",
+              "partOfSpeech": "n.",
+              "meaningVi": "van nạp",
+              "example": "The intake valve lets air enter the cylinder.",
+              "exampleVi": "Van nạp cho không khí vào xi lanh."
+            },
+            {
+              "word": "exhaust valve",
+              "ipa": "/ɪɡˈzɔːst vælv/",
+              "partOfSpeech": "n.",
+              "meaningVi": "van xả",
+              "example": "The exhaust valve releases burnt gas.",
+              "exampleVi": "Van xả đưa khí đã cháy ra ngoài."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The piston moves up and down inside the cylinder.",
+              "vi": "Piston chuyển động lên xuống bên trong xi lanh."
+            },
+            {
+              "en": "The camshaft controls the intake valve and exhaust valve.",
+              "vi": "Trục cam điều khiển van nạp và van xả."
+            },
+            {
+              "en": "The cylinder head is bolted to the cylinder block.",
+              "vi": "Nắp máy được bắt bu lông vào thân máy."
+            },
+            {
+              "en": "Burnt gas leaves through the exhaust valve.",
+              "vi": "Khí đã cháy thoát ra qua van xả."
+            },
+            {
+              "en": "The crankshaft is housed in the crankcase.",
+              "vi": "Trục khuỷu được đặt trong các-te."
+            }
+          ]
+        },
+        {
+          "title": "The Four-Stroke Cycle",
+          "goal": "Mô tả bốn kỳ của động cơ và các vị trí điểm chết của piston.",
+          "tipVi": "Dùng when, after, before, as soon as để nối các bước: After the fuel is ignited, the piston moves downward.",
+          "vocabulary": [
+            {
+              "word": "stroke",
+              "ipa": "/stroʊk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hành trình, kỳ (của piston)",
+              "example": "One stroke is the piston movement from TDC to BDC.",
+              "exampleVi": "Một hành trình là chuyển động của piston từ điểm chết trên xuống điểm chết dưới."
+            },
+            {
+              "word": "intake stroke",
+              "ipa": "/ˈɪnteɪk stroʊk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kỳ nạp",
+              "example": "The air-fuel mixture enters during the intake stroke.",
+              "exampleVi": "Hỗn hợp khí và nhiên liệu đi vào trong kỳ nạp."
+            },
+            {
+              "word": "compression",
+              "ipa": "/kəmˈpreʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự nén, kỳ nén",
+              "example": "The piston performs work on the charge during compression.",
+              "exampleVi": "Piston sinh công lên hỗn hợp trong kỳ nén."
+            },
+            {
+              "word": "power stroke",
+              "ipa": "/ˈpaʊər stroʊk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kỳ nổ (sinh công)",
+              "example": "The power stroke pushes the piston downward.",
+              "exampleVi": "Kỳ nổ đẩy piston đi xuống."
+            },
+            {
+              "word": "exhaust stroke",
+              "ipa": "/ɪɡˈzɔːst stroʊk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kỳ xả",
+              "example": "Burnt gas leaves the cylinder in the exhaust stroke.",
+              "exampleVi": "Khí đã cháy rời xi lanh trong kỳ xả."
+            },
+            {
+              "word": "top dead centre",
+              "ipa": "/tɑːp ded ˈsentər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điểm chết trên",
+              "example": "The piston is nearest to the valves at top dead centre.",
+              "exampleVi": "Piston gần các van nhất ở điểm chết trên."
+            },
+            {
+              "word": "bottom dead centre",
+              "ipa": "/ˈbɑːtəm ded ˈsentər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điểm chết dưới",
+              "example": "The piston is furthest from the valves at bottom dead centre.",
+              "exampleVi": "Piston xa các van nhất ở điểm chết dưới."
+            },
+            {
+              "word": "spark ignition",
+              "ipa": "/spɑːrk ɪɡˈnɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đánh lửa cưỡng bức",
+              "example": "In a petrol engine, spark ignition starts the combustion.",
+              "exampleVi": "Trong động cơ xăng, đánh lửa cưỡng bức bắt đầu quá trình cháy."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The piston reaches top dead centre before ignition begins.",
+              "vi": "Piston lên đến điểm chết trên trước khi quá trình đánh lửa bắt đầu."
+            },
+            {
+              "en": "Both valves are closed during the compression stroke.",
+              "vi": "Cả hai van đều đóng trong kỳ nén."
+            },
+            {
+              "en": "After the fuel is ignited, the piston moves downward.",
+              "vi": "Sau khi nhiên liệu bị đốt cháy, piston đi xuống."
+            },
+            {
+              "en": "The exhaust valve opens when the power stroke ends.",
+              "vi": "Van xả mở khi kỳ nổ kết thúc."
+            },
+            {
+              "en": "The crankshaft makes two revolutions in a four-stroke cycle.",
+              "vi": "Trục khuỷu quay hai vòng trong một chu trình bốn kỳ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electric Motors",
+      "description": "Tìm hiểu nguồn điện, từ trường và cấu tạo, chức năng các bộ phận của động cơ điện.",
+      "lessons": [
+        {
+          "title": "Current and Energy",
+          "goal": "Phân biệt các loại dòng điện và dạng năng lượng liên quan đến động cơ điện.",
+          "tipVi": "Viết tắt DC (direct current) và AC (alternating current); đọc từng chữ cái: /diː siː/ và /eɪ siː/.",
+          "vocabulary": [
+            {
+              "word": "direct current",
+              "ipa": "/dəˈrekt ˈkɜːrənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dòng điện một chiều",
+              "example": "A battery supplies direct current to a small motor.",
+              "exampleVi": "Pin cấp dòng điện một chiều cho một động cơ nhỏ."
+            },
+            {
+              "word": "alternating current",
+              "ipa": "/ˈɔːltərneɪtɪŋ ˈkɜːrənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dòng điện xoay chiều",
+              "example": "The power grid supplies alternating current to factories.",
+              "exampleVi": "Lưới điện cấp dòng điện xoay chiều cho các nhà máy."
+            },
+            {
+              "word": "electric current",
+              "ipa": "/ɪˈlektrɪk ˈkɜːrənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dòng điện",
+              "example": "An electric current flows through the wire winding.",
+              "exampleVi": "Dòng điện chạy qua cuộn dây."
+            },
+            {
+              "word": "battery",
+              "ipa": "/ˈbætəri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "pin, ắc quy",
+              "example": "A small battery can run this motor for an hour.",
+              "exampleVi": "Một viên pin nhỏ có thể chạy động cơ này trong một giờ."
+            },
+            {
+              "word": "electrical energy",
+              "ipa": "/ɪˈlektrɪkəl ˈenərdʒi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện năng",
+              "example": "The motor uses electrical energy from the supply.",
+              "exampleVi": "Động cơ dùng điện năng từ nguồn cấp."
+            },
+            {
+              "word": "mechanical energy",
+              "ipa": "/məˈkænɪkəl ˈenərdʒi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cơ năng",
+              "example": "The shaft delivers mechanical energy to the machine.",
+              "exampleVi": "Trục truyền cơ năng cho máy."
+            },
+            {
+              "word": "power grid",
+              "ipa": "/ˈpaʊər ɡrɪd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lưới điện",
+              "example": "Many motors are connected to the power grid.",
+              "exampleVi": "Nhiều động cơ được nối với lưới điện."
+            },
+            {
+              "word": "rectifier",
+              "ipa": "/ˈrektɪfaɪər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ chỉnh lưu",
+              "example": "A rectifier changes alternating current into direct current.",
+              "exampleVi": "Bộ chỉnh lưu đổi dòng xoay chiều thành dòng một chiều."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Batteries supply direct current to small motors.",
+              "vi": "Pin cấp dòng điện một chiều cho các động cơ nhỏ."
+            },
+            {
+              "en": "Alternating current comes from the power grid.",
+              "vi": "Dòng điện xoay chiều đến từ lưới điện."
+            },
+            {
+              "en": "A motor converts electrical energy into mechanical energy.",
+              "vi": "Động cơ biến điện năng thành cơ năng."
+            },
+            {
+              "en": "A rectifier changes alternating current into direct current.",
+              "vi": "Bộ chỉnh lưu biến dòng xoay chiều thành dòng một chiều."
+            },
+            {
+              "en": "Electric current flows through the winding.",
+              "vi": "Dòng điện chạy qua cuộn dây."
+            }
+          ]
+        },
+        {
+          "title": "Magnetism and Generators",
+          "goal": "Giải thích cách từ trường và dòng điện tương tác trong động cơ.",
+          "tipVi": "Động từ chỉ chức năng thường gặp: produce, provide, convert, generate, control. Ví dụ: The stator produces a magnetic field.",
+          "vocabulary": [
+            {
+              "word": "magnetic field",
+              "ipa": "/mæɡˈnetɪk fiːld/",
+              "partOfSpeech": "n.",
+              "meaningVi": "từ trường",
+              "example": "A wire carrying current creates a magnetic field.",
+              "exampleVi": "Dây dẫn có dòng điện tạo ra từ trường."
+            },
+            {
+              "word": "electromagnetism",
+              "ipa": "/ɪˌlektroʊˈmæɡnətɪzəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện từ học",
+              "example": "The study of electromagnetism helps us design motors.",
+              "exampleVi": "Việc nghiên cứu điện từ học giúp ta thiết kế động cơ."
+            },
+            {
+              "word": "permanent magnet",
+              "ipa": "/ˈpɜːrmənənt ˈmæɡnət/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nam châm vĩnh cửu",
+              "example": "A permanent magnet keeps its magnetism without power.",
+              "exampleVi": "Nam châm vĩnh cửu giữ từ tính mà không cần điện."
+            },
+            {
+              "word": "electromagnet",
+              "ipa": "/ɪˈlektroʊˌmæɡnət/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nam châm điện",
+              "example": "An electromagnet becomes magnetic when current flows.",
+              "exampleVi": "Nam châm điện có từ tính khi có dòng điện chạy qua."
+            },
+            {
+              "word": "electric field",
+              "ipa": "/ɪˈlektrɪk fiːld/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện trường",
+              "example": "An electric field forces charges to move.",
+              "exampleVi": "Điện trường làm các điện tích chuyển động."
+            },
+            {
+              "word": "electric generator",
+              "ipa": "/ɪˈlektrɪk ˈdʒenəˌreɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy phát điện",
+              "example": "An electric generator works like a motor in reverse.",
+              "exampleVi": "Máy phát điện hoạt động như một động cơ chạy ngược."
+            },
+            {
+              "word": "nuclear energy",
+              "ipa": "/ˈnuːkliər ˈenərdʒi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "năng lượng hạt nhân",
+              "example": "A power plant can turn nuclear energy into electricity.",
+              "exampleVi": "Nhà máy điện có thể biến năng lượng hạt nhân thành điện."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Like poles repel and unlike poles attract each other.",
+              "vi": "Các cực cùng dấu đẩy nhau còn cực khác dấu hút nhau."
+            },
+            {
+              "en": "A wire carrying current produces a magnetic field.",
+              "vi": "Dây dẫn mang dòng điện tạo ra từ trường."
+            },
+            {
+              "en": "An electric generator turns motion into electricity.",
+              "vi": "Máy phát điện biến chuyển động thành điện."
+            },
+            {
+              "en": "The iron becomes an electromagnet when current flows.",
+              "vi": "Lõi sắt trở thành nam châm điện khi có dòng điện chạy qua."
+            },
+            {
+              "en": "Some motors use a permanent magnet instead of a coil.",
+              "vi": "Một số động cơ dùng nam châm vĩnh cửu thay cho cuộn dây."
+            }
+          ]
+        },
+        {
+          "title": "Motor Components",
+          "goal": "Gọi tên các bộ phận của động cơ điện và nêu chức năng của chúng.",
+          "tipVi": "Mẫu mô tả chức năng: The function of the rotor is to convert electrical energy into motion.",
+          "vocabulary": [
+            {
+              "word": "rotor",
+              "ipa": "/ˈroʊtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "rôto, phần quay",
+              "example": "The rotor turns inside the magnetic field.",
+              "exampleVi": "Rôto quay bên trong từ trường."
+            },
+            {
+              "word": "stator",
+              "ipa": "/ˈsteɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "stato, phần đứng yên",
+              "example": "The stator produces a magnetic field around the rotor.",
+              "exampleVi": "Stato tạo ra từ trường xung quanh rôto."
+            },
+            {
+              "word": "armature",
+              "ipa": "/ˈɑːrmətʃər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần ứng",
+              "example": "The armature is placed between the north and south poles.",
+              "exampleVi": "Phần ứng được đặt giữa cực bắc và cực nam."
+            },
+            {
+              "word": "field coil",
+              "ipa": "/fiːld kɔɪl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cuộn dây kích từ",
+              "example": "Current flows through the field coil to make the magnet.",
+              "exampleVi": "Dòng điện chạy qua cuộn kích từ để tạo ra nam châm."
+            },
+            {
+              "word": "commutator",
+              "ipa": "/ˈkɑːmjəˌteɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cổ góp",
+              "example": "The commutator reverses the direction of the current.",
+              "exampleVi": "Cổ góp đổi chiều dòng điện."
+            },
+            {
+              "word": "brushes",
+              "ipa": "/ˈbrʌʃɪz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chổi than",
+              "example": "Carbon brushes carry current to the commutator.",
+              "exampleVi": "Chổi than dẫn dòng điện đến cổ góp."
+            },
+            {
+              "word": "brushless",
+              "ipa": "/ˈbrʌʃləs/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "không có chổi than",
+              "example": "A brushless motor needs less maintenance.",
+              "exampleVi": "Động cơ không chổi than cần ít bảo dưỡng hơn."
+            },
+            {
+              "word": "traction motor",
+              "ipa": "/ˈtrækʃən ˈmoʊtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ kéo",
+              "example": "A traction motor drives the wheels of a train.",
+              "exampleVi": "Động cơ kéo dẫn động các bánh của tàu hỏa."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The stator stays still while the rotor turns.",
+              "vi": "Stato đứng yên trong khi rôto quay."
+            },
+            {
+              "en": "The armature turns between the poles of the field magnet.",
+              "vi": "Phần ứng quay giữa các cực của nam châm kích từ."
+            },
+            {
+              "en": "Brushes touch the commutator as it rotates.",
+              "vi": "Chổi than tiếp xúc với cổ góp khi nó quay."
+            },
+            {
+              "en": "A brushless motor lasts longer than a brushed motor.",
+              "vi": "Động cơ không chổi than bền hơn động cơ có chổi than."
+            },
+            {
+              "en": "The function of the stator is to produce a magnetic field.",
+              "vi": "Chức năng của stato là tạo ra từ trường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Circuits and Control",
+      "description": "Học từ vựng về linh kiện mạch điện, định luật cơ bản và bộ điều khiển logic khả trình PLC.",
+      "lessons": [
+        {
+          "title": "Circuit Elements",
+          "goal": "Gọi tên và nêu công dụng của các linh kiện điện tử cơ bản.",
+          "tipVi": "Mệnh đề quan hệ xác định đi ngay sau danh từ: A diode is a component which allows current in one direction.",
+          "vocabulary": [
+            {
+              "word": "circuit element",
+              "ipa": "/ˈsɜːrkɪt ˈelɪmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần tử mạch điện",
+              "example": "A circuit element is a basic part of an electrical circuit.",
+              "exampleVi": "Phần tử mạch điện là một bộ phận cơ bản của mạch điện."
+            },
+            {
+              "word": "resistor",
+              "ipa": "/rɪˈzɪstər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện trở",
+              "example": "A resistor limits the flow of current.",
+              "exampleVi": "Điện trở hạn chế dòng điện chạy qua."
+            },
+            {
+              "word": "capacitor",
+              "ipa": "/kəˈpæsɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tụ điện",
+              "example": "A capacitor stores electrical charge for a short time.",
+              "exampleVi": "Tụ điện tích trữ điện tích trong thời gian ngắn."
+            },
+            {
+              "word": "inductor",
+              "ipa": "/ɪnˈdʌktər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cuộn cảm",
+              "example": "An inductor stores energy in a magnetic field.",
+              "exampleVi": "Cuộn cảm tích trữ năng lượng trong từ trường."
+            },
+            {
+              "word": "diode",
+              "ipa": "/ˈdaɪoʊd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đi-ốt",
+              "example": "A diode allows current to flow in one direction only.",
+              "exampleVi": "Đi-ốt chỉ cho dòng điện chạy theo một chiều."
+            },
+            {
+              "word": "transistor",
+              "ipa": "/trænˈzɪstər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tran-zi-to",
+              "example": "A transistor can work as a switch or an amplifier.",
+              "exampleVi": "Tran-zi-to có thể hoạt động như công tắc hoặc bộ khuếch đại."
+            },
+            {
+              "word": "relay",
+              "ipa": "/ˈriːleɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "rơ-le",
+              "example": "A relay uses a small current to switch a large one.",
+              "exampleVi": "Rơ-le dùng dòng nhỏ để đóng cắt dòng lớn."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A resistor is a device that resists the flow of current.",
+              "vi": "Điện trở là thiết bị cản trở dòng điện chạy qua."
+            },
+            {
+              "en": "A diode is a component which allows current in one direction.",
+              "vi": "Đi-ốt là linh kiện cho dòng điện đi theo một chiều."
+            },
+            {
+              "en": "Capacitors are used to store charge temporarily.",
+              "vi": "Tụ điện được dùng để tích điện tạm thời."
+            },
+            {
+              "en": "A transistor can switch a signal on and off.",
+              "vi": "Tran-zi-to có thể bật tắt một tín hiệu."
+            },
+            {
+              "en": "An inductor is a passive component that stores magnetic energy.",
+              "vi": "Cuộn cảm là linh kiện thụ động tích trữ năng lượng từ."
+            }
+          ]
+        },
+        {
+          "title": "Circuit Laws and Quantities",
+          "goal": "Dùng đúng thuật ngữ về điện áp, dòng điện và định luật Ohm khi đọc sơ đồ mạch.",
+          "tipVi": "Dùng thì hiện tại đơn để phát biểu định luật và sự thật hiển nhiên: Voltage pushes current through the circuit.",
+          "vocabulary": [
+            {
+              "word": "voltage",
+              "ipa": "/ˈvoʊltɪdʒ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện áp",
+              "example": "The voltage across the resistor is five volts.",
+              "exampleVi": "Điện áp trên điện trở là năm vôn."
+            },
+            {
+              "word": "current",
+              "ipa": "/ˈkɜːrənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cường độ dòng điện",
+              "example": "The current in a series circuit is the same everywhere.",
+              "exampleVi": "Cường độ dòng điện trong mạch nối tiếp là như nhau ở mọi nơi."
+            },
+            {
+              "word": "Ohm's Law",
+              "ipa": "/oʊmz lɔː/",
+              "partOfSpeech": "n.",
+              "meaningVi": "định luật Ohm",
+              "example": "Ohm's Law says that voltage equals current times resistance.",
+              "exampleVi": "Định luật Ohm nói rằng điện áp bằng dòng điện nhân điện trở."
+            },
+            {
+              "word": "DC circuit",
+              "ipa": "/ˌdiː ˈsiː ˈsɜːrkɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mạch điện một chiều",
+              "example": "A flashlight is a simple DC circuit powered by a battery.",
+              "exampleVi": "Đèn pin là một mạch điện một chiều đơn giản chạy bằng pin."
+            },
+            {
+              "word": "AC circuit",
+              "ipa": "/ˌeɪ ˈsiː ˈsɜːrkɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mạch điện xoay chiều",
+              "example": "The AC circuit in a house changes direction many times a second.",
+              "exampleVi": "Mạch xoay chiều trong nhà đổi chiều nhiều lần mỗi giây."
+            },
+            {
+              "word": "circuit diagram",
+              "ipa": "/ˈsɜːrkɪt ˈdaɪəɡræm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sơ đồ mạch điện",
+              "example": "Read the circuit diagram before you build the circuit.",
+              "exampleVi": "Hãy đọc sơ đồ mạch trước khi lắp mạch."
+            },
+            {
+              "word": "signal behavior",
+              "ipa": "/ˈsɪɡnəl bɪˈheɪvjər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đặc tính của tín hiệu",
+              "example": "Engineers study signal behavior with an oscilloscope.",
+              "exampleVi": "Kỹ sư nghiên cứu đặc tính tín hiệu bằng máy hiện sóng."
+            },
+            {
+              "word": "power supply",
+              "ipa": "/ˈpaʊər səˈplaɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nguồn cấp điện",
+              "example": "The power supply provides stable voltage to the board.",
+              "exampleVi": "Nguồn cấp điện cung cấp điện áp ổn định cho bo mạch."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Ohm's Law links voltage, current and resistance.",
+              "vi": "Định luật Ohm liên hệ điện áp, dòng điện và điện trở."
+            },
+            {
+              "en": "A circuit diagram shows how the parts are connected.",
+              "vi": "Sơ đồ mạch cho thấy các bộ phận được nối với nhau thế nào."
+            },
+            {
+              "en": "Voltage pushes current through the circuit.",
+              "vi": "Điện áp đẩy dòng điện chạy qua mạch."
+            },
+            {
+              "en": "In an AC circuit, the current changes direction.",
+              "vi": "Trong mạch xoay chiều, dòng điện đổi chiều."
+            },
+            {
+              "en": "A power supply gives the circuit a stable voltage.",
+              "vi": "Nguồn cấp điện cho mạch một điện áp ổn định."
+            }
+          ]
+        },
+        {
+          "title": "PLC Systems",
+          "goal": "Mô tả thành phần và công dụng của hệ thống PLC trong điều khiển công nghiệp.",
+          "tipVi": "Dùng ‘be used to + V’ để nêu mục đích: PLCs are used to automate machines and processes.",
+          "vocabulary": [
+            {
+              "word": "programmable logic controller",
+              "ipa": "/proʊˈɡræməbl ˈlɑːdʒɪk kənˈtroʊlər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ điều khiển logic khả trình",
+              "example": "A programmable logic controller is a rugged industrial computer.",
+              "exampleVi": "Bộ điều khiển logic khả trình là máy tính công nghiệp bền chắc."
+            },
+            {
+              "word": "ladder diagram",
+              "ipa": "/ˈlædər ˈdaɪəɡræm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sơ đồ bậc thang",
+              "example": "The program is drawn as a ladder diagram on the screen.",
+              "exampleVi": "Chương trình được vẽ dưới dạng sơ đồ bậc thang trên màn hình."
+            },
+            {
+              "word": "PLC system",
+              "ipa": "/ˌpiː el ˈsiː ˈsɪstəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hệ thống PLC",
+              "example": "A PLC system can control an entire production line.",
+              "exampleVi": "Một hệ thống PLC có thể điều khiển cả dây chuyền sản xuất."
+            },
+            {
+              "word": "sensor",
+              "ipa": "/ˈsensər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cảm biến",
+              "example": "A sensor sends a signal to the PLC when a box arrives.",
+              "exampleVi": "Cảm biến gửi tín hiệu đến PLC khi có hộp đến."
+            },
+            {
+              "word": "input/output module",
+              "ipa": "/ˈɪnpʊt ˈaʊtpʊt ˈmɑːdʒuːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mô-đun vào/ra",
+              "example": "The input/output module connects the PLC to sensors and motors.",
+              "exampleVi": "Mô-đun vào/ra nối PLC với cảm biến và động cơ."
+            },
+            {
+              "word": "counter",
+              "ipa": "/ˈkaʊntər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ đếm",
+              "example": "A counter records how many parts pass the sensor.",
+              "exampleVi": "Bộ đếm ghi lại có bao nhiêu chi tiết đi qua cảm biến."
+            },
+            {
+              "word": "timer",
+              "ipa": "/ˈtaɪmər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ định thời",
+              "example": "A timer delays the start of the motor by five seconds.",
+              "exampleVi": "Bộ định thời làm trễ việc khởi động động cơ năm giây."
+            },
+            {
+              "word": "control algorithm",
+              "ipa": "/kənˈtroʊl ˈælɡərɪðəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thuật toán điều khiển",
+              "example": "The control algorithm decides when the valve opens.",
+              "exampleVi": "Thuật toán điều khiển quyết định khi nào van mở."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "PLCs are used to automate machines and processes.",
+              "vi": "PLC được dùng để tự động hóa máy móc và quy trình."
+            },
+            {
+              "en": "Input units receive signals from sensors.",
+              "vi": "Các khối đầu vào nhận tín hiệu từ cảm biến."
+            },
+            {
+              "en": "The CPU processes all the data in the PLC system.",
+              "vi": "CPU xử lý toàn bộ dữ liệu trong hệ thống PLC."
+            },
+            {
+              "en": "Output signals are sent to control actuators.",
+              "vi": "Tín hiệu đầu ra được gửi đi để điều khiển cơ cấu chấp hành."
+            },
+            {
+              "en": "A timer starts the conveyor after a short delay.",
+              "vi": "Bộ định thời khởi động băng tải sau một khoảng trễ ngắn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Embedded Systems and Microcontrollers",
+      "description": "Học thuật ngữ về hệ thống nhúng, cổng vào/ra, tín hiệu và quy trình lập trình vi điều khiển.",
+      "lessons": [
+        {
+          "title": "Embedded Hardware",
+          "goal": "Định nghĩa hệ thống nhúng và nhận biết các thành phần phần cứng chính.",
+          "tipVi": "Mẫu định nghĩa: A + N + is + a + noun + that/which + V. Ví dụ: A sensor is a device which detects changes.",
+          "vocabulary": [
+            {
+              "word": "embedded system",
+              "ipa": "/ɪmˈbedɪd ˈsɪstəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hệ thống nhúng",
+              "example": "An embedded system performs one dedicated task in a larger device.",
+              "exampleVi": "Hệ thống nhúng thực hiện một nhiệm vụ chuyên biệt trong một thiết bị lớn hơn."
+            },
+            {
+              "word": "hardware",
+              "ipa": "/ˈhɑːrdwer/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần cứng",
+              "example": "The hardware includes the chip, the sensors and the display.",
+              "exampleVi": "Phần cứng gồm chip, các cảm biến và màn hình."
+            },
+            {
+              "word": "firmware",
+              "ipa": "/ˈfɜːrmwer/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phần sụn",
+              "example": "The firmware is stored permanently in the memory.",
+              "exampleVi": "Phần sụn được lưu vĩnh viễn trong bộ nhớ."
+            },
+            {
+              "word": "microcontroller",
+              "ipa": "/ˌmaɪkroʊkənˈtroʊlər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vi điều khiển",
+              "example": "A microcontroller is a small computer on a single chip.",
+              "exampleVi": "Vi điều khiển là một máy tính nhỏ trên một con chip."
+            },
+            {
+              "word": "microprocessor",
+              "ipa": "/ˌmaɪkroʊˈprɑːsesər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ vi xử lý",
+              "example": "A microprocessor needs external memory to work.",
+              "exampleVi": "Bộ vi xử lý cần bộ nhớ ngoài để hoạt động."
+            },
+            {
+              "word": "integrated circuit",
+              "ipa": "/ˈɪntɪɡreɪtɪd ˈsɜːrkɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mạch tích hợp",
+              "example": "An integrated circuit packs many transistors on a tiny chip.",
+              "exampleVi": "Mạch tích hợp chứa nhiều tran-zi-to trên một con chip nhỏ."
+            },
+            {
+              "word": "central processing unit",
+              "ipa": "/ˈsentrəl ˈprɑːsesɪŋ ˈjuːnɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ xử lý trung tâm",
+              "example": "The central processing unit executes the program instructions.",
+              "exampleVi": "Bộ xử lý trung tâm thực thi các lệnh của chương trình."
+            },
+            {
+              "word": "flash memory",
+              "ipa": "/flæʃ ˈmeməri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ nhớ flash",
+              "example": "The chip uses flash memory to keep the program without power.",
+              "exampleVi": "Con chip dùng bộ nhớ flash để giữ chương trình khi không có điện."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A washing machine contains an embedded system.",
+              "vi": "Máy giặt chứa một hệ thống nhúng."
+            },
+            {
+              "en": "The microcontroller contains a CPU, memory and I/O ports.",
+              "vi": "Vi điều khiển chứa CPU, bộ nhớ và các cổng vào/ra."
+            },
+            {
+              "en": "Firmware is software that is stored permanently in memory.",
+              "vi": "Phần sụn là phần mềm được lưu vĩnh viễn trong bộ nhớ."
+            },
+            {
+              "en": "Embedded systems repeat one task reliably.",
+              "vi": "Hệ thống nhúng lặp lại một nhiệm vụ một cách tin cậy."
+            },
+            {
+              "en": "Unlike a PC, an embedded system has a dedicated function.",
+              "vi": "Khác với máy tính cá nhân, hệ thống nhúng có chức năng chuyên biệt."
+            }
+          ]
+        },
+        {
+          "title": "Inputs, Outputs and Signals",
+          "goal": "Mô tả cách vi điều khiển nhận tín hiệu và điều khiển thiết bị ngoại vi.",
+          "tipVi": "Câu điều kiện loại 1: If + hiện tại đơn, will + V. Không dùng will trong mệnh đề if.",
+          "vocabulary": [
+            {
+              "word": "I/O port",
+              "ipa": "/ˌaɪ ˈoʊ pɔːrt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cổng vào/ra",
+              "example": "Each I/O port has several pins.",
+              "exampleVi": "Mỗi cổng vào/ra có nhiều chân."
+            },
+            {
+              "word": "pin",
+              "ipa": "/pɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chân (của vi mạch)",
+              "example": "Connect the sensor to pin A0.",
+              "exampleVi": "Hãy nối cảm biến vào chân A0."
+            },
+            {
+              "word": "analog",
+              "ipa": "/ˈænəlɔːɡ/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "tương tự",
+              "example": "A temperature sensor gives an analog output.",
+              "exampleVi": "Cảm biến nhiệt độ cho ngõ ra tương tự."
+            },
+            {
+              "word": "digital",
+              "ipa": "/ˈdɪdʒɪtl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "số",
+              "example": "The microcontroller works with digital values only.",
+              "exampleVi": "Vi điều khiển chỉ làm việc với các giá trị số."
+            },
+            {
+              "word": "analog-to-digital converter",
+              "ipa": "/ˈænəlɔːɡ tə ˈdɪdʒɪtl kənˈvɜːrtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bộ chuyển đổi tương tự sang số",
+              "example": "The analog-to-digital converter changes voltage into a number.",
+              "exampleVi": "Bộ chuyển đổi tương tự sang số đổi điện áp thành một con số."
+            },
+            {
+              "word": "threshold",
+              "ipa": "/ˈθreʃhoʊld/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ngưỡng",
+              "example": "The alarm sounds when the value passes the threshold.",
+              "exampleVi": "Còi báo kêu khi giá trị vượt qua ngưỡng."
+            },
+            {
+              "word": "pulse width modulation",
+              "ipa": "/pʌls wɪdθ ˌmɑːdʒəˈleɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điều chế độ rộng xung",
+              "example": "The board uses pulse width modulation to dim the LED.",
+              "exampleVi": "Bo mạch dùng điều chế độ rộng xung để làm mờ đèn LED."
+            },
+            {
+              "word": "real-time",
+              "ipa": "/ˈriːl taɪm/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thời gian thực",
+              "example": "A real-time system must respond within a fixed time.",
+              "exampleVi": "Hệ thống thời gian thực phải đáp ứng trong một thời gian cố định."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The sensor sends an analog signal to the microcontroller.",
+              "vi": "Cảm biến gửi tín hiệu tương tự đến vi điều khiển."
+            },
+            {
+              "en": "If the temperature rises above 30 degrees, the fan will start.",
+              "vi": "Nếu nhiệt độ tăng trên 30 độ, quạt sẽ chạy."
+            },
+            {
+              "en": "Do not exceed the maximum voltage of the pin.",
+              "vi": "Không được vượt quá điện áp tối đa của chân."
+            },
+            {
+              "en": "The output pin controls the motor through a relay.",
+              "vi": "Chân ngõ ra điều khiển động cơ thông qua rơ-le."
+            },
+            {
+              "en": "The converter changes an analog signal into a digital value.",
+              "vi": "Bộ chuyển đổi đổi tín hiệu tương tự thành giá trị số."
+            }
+          ]
+        },
+        {
+          "title": "Programming Workflow",
+          "goal": "Mô tả các bước viết, biên dịch và nạp chương trình cho vi điều khiển.",
+          "tipVi": "Dùng câu mệnh lệnh và từ chỉ trình tự First, Then, Next, Finally. Cấm: Do not + V.",
+          "vocabulary": [
+            {
+              "word": "development board",
+              "ipa": "/dɪˈveləpmənt bɔːrd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bo mạch phát triển",
+              "example": "A development board makes it easy to test a new idea.",
+              "exampleVi": "Bo mạch phát triển giúp thử nghiệm ý tưởng mới dễ dàng."
+            },
+            {
+              "word": "source code",
+              "ipa": "/sɔːrs koʊd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mã nguồn",
+              "example": "Save the source code before you compile it.",
+              "exampleVi": "Hãy lưu mã nguồn trước khi biên dịch."
+            },
+            {
+              "word": "integrated development environment",
+              "ipa": "/ˈɪntɪɡreɪtɪd dɪˈveləpmənt ɪnˈvaɪrənmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "môi trường phát triển tích hợp",
+              "example": "The integrated development environment shows errors as you type.",
+              "exampleVi": "Môi trường phát triển tích hợp hiển thị lỗi khi bạn gõ."
+            },
+            {
+              "word": "compile",
+              "ipa": "/kəmˈpaɪl/",
+              "partOfSpeech": "v.",
+              "meaningVi": "biên dịch",
+              "example": "Click the button to compile the program.",
+              "exampleVi": "Nhấn nút để biên dịch chương trình."
+            },
+            {
+              "word": "upload",
+              "ipa": "/ʌpˈloʊd/",
+              "partOfSpeech": "v.",
+              "meaningVi": "nạp (chương trình) lên bo mạch",
+              "example": "Connect the USB cable, then upload the code.",
+              "exampleVi": "Nối cáp USB rồi nạp mã lên bo mạch."
+            },
+            {
+              "word": "debug",
+              "ipa": "/diːˈbʌɡ/",
+              "partOfSpeech": "v.",
+              "meaningVi": "gỡ lỗi",
+              "example": "Engineers debug the program by checking each step.",
+              "exampleVi": "Kỹ sư gỡ lỗi chương trình bằng cách kiểm tra từng bước."
+            },
+            {
+              "word": "communication protocol",
+              "ipa": "/kəˌmjuːnɪˈkeɪʃən ˈproʊtəkɔːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao thức truyền thông",
+              "example": "A communication protocol defines how devices exchange data.",
+              "exampleVi": "Giao thức truyền thông quy định cách các thiết bị trao đổi dữ liệu."
+            },
+            {
+              "word": "UART",
+              "ipa": "/ˈjuːɑːrt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giao tiếp nối tiếp UART",
+              "example": "The board talks to the computer through UART.",
+              "exampleVi": "Bo mạch giao tiếp với máy tính qua UART."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Select the correct board and port.",
+              "vi": "Hãy chọn đúng bo mạch và cổng."
+            },
+            {
+              "en": "Do not unplug the board while the code is uploading.",
+              "vi": "Đừng rút bo mạch khi mã đang được nạp."
+            },
+            {
+              "en": "Unless you select the correct port, the upload will fail.",
+              "vi": "Nếu không chọn đúng cổng, việc nạp sẽ thất bại."
+            },
+            {
+              "en": "If you upload this code, the LED will blink every second.",
+              "vi": "Nếu bạn nạp mã này, đèn LED sẽ nhấp nháy mỗi giây."
+            },
+            {
+              "en": "Next, connect the board to the computer with a USB cable.",
+              "vi": "Tiếp theo, nối bo mạch với máy tính bằng cáp USB."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CAD/CAM and Robotic Arms",
+      "description": "Từ thiết kế số CAD/CAM đến cánh tay robot công nghiệp: thuật ngữ, chuyển động và tác vụ tự động.",
+      "lessons": [
+        {
+          "title": "From CAD to CAM",
+          "goal": "Mô tả quy trình đi từ mô hình thiết kế số đến gia công thực tế.",
+          "tipVi": "Dùng have to + V cho quy định bắt buộc: You have to define the dimensions before exporting the model.",
+          "vocabulary": [
+            {
+              "word": "computer-aided design",
+              "ipa": "/kəmˈpjuːtər ˈeɪdɪd dɪˈzaɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thiết kế có sự hỗ trợ của máy tính (CAD)",
+              "example": "Engineers use computer-aided design to draw precise parts.",
+              "exampleVi": "Kỹ sư dùng thiết kế có hỗ trợ máy tính để vẽ các chi tiết chính xác."
+            },
+            {
+              "word": "computer-aided manufacturing",
+              "ipa": "/kəmˈpjuːtər ˈeɪdɪd ˌmænjuˈfæktʃərɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sản xuất có sự hỗ trợ của máy tính (CAM)",
+              "example": "We use computer-aided manufacturing to generate machine instructions.",
+              "exampleVi": "Chúng tôi dùng sản xuất có hỗ trợ máy tính để tạo lệnh cho máy."
+            },
+            {
+              "word": "virtual modeling",
+              "ipa": "/ˈvɜːrtʃuəl ˈmɑːdlɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mô hình hóa ảo",
+              "example": "Engineers rely on virtual modeling to test a design on screen.",
+              "exampleVi": "Kỹ sư dựa vào mô hình hóa ảo để thử thiết kế trên màn hình."
+            },
+            {
+              "word": "3D model",
+              "ipa": "/ˌθriː ˈdiː ˈmɑːdl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mô hình 3D",
+              "example": "Rotate the 3D model to check every side.",
+              "exampleVi": "Hãy xoay mô hình 3D để kiểm tra mọi mặt."
+            },
+            {
+              "word": "geometric dimensioning",
+              "ipa": "/ˌdʒiːəˈmetrɪk dɪˈmenʃənɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ghi kích thước hình học",
+              "example": "Use geometric dimensioning to define the size of each feature.",
+              "exampleVi": "Dùng ghi kích thước hình học để xác định kích thước từng chi tiết."
+            },
+            {
+              "word": "tolerance analysis",
+              "ipa": "/ˈtɑːlərəns əˈnæləsɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phân tích dung sai",
+              "example": "Run a tolerance analysis before releasing the drawing.",
+              "exampleVi": "Hãy phân tích dung sai trước khi phát hành bản vẽ."
+            },
+            {
+              "word": "tool path",
+              "ipa": "/tuːl pæθ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đường chạy dao",
+              "example": "The CAM software generates the tool path for the cutter.",
+              "exampleVi": "Phần mềm CAM tạo đường chạy dao cho dao cắt."
+            },
+            {
+              "word": "physical fabrication",
+              "ipa": "/ˈfɪzɪkl ˌfæbrɪˈkeɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chế tạo thực tế",
+              "example": "The part moves to physical fabrication after approval.",
+              "exampleVi": "Chi tiết chuyển sang chế tạo thực tế sau khi được duyệt."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "CAD software creates precise 2D drawings and 3D models.",
+              "vi": "Phần mềm CAD tạo bản vẽ 2D và mô hình 3D chính xác."
+            },
+            {
+              "en": "CAM software converts design data into machine instructions.",
+              "vi": "Phần mềm CAM chuyển dữ liệu thiết kế thành lệnh cho máy."
+            },
+            {
+              "en": "You have to define the dimensions before exporting the model.",
+              "vi": "Bạn phải xác định kích thước trước khi xuất mô hình."
+            },
+            {
+              "en": "Digital models are transferred to the CAM software.",
+              "vi": "Các mô hình số được chuyển sang phần mềm CAM."
+            },
+            {
+              "en": "Tolerance analysis helps engineers avoid assembly problems.",
+              "vi": "Phân tích dung sai giúp kỹ sư tránh lỗi lắp ráp."
+            }
+          ]
+        },
+        {
+          "title": "Robot Components",
+          "goal": "Gọi tên các bộ phận cấu thành của cánh tay robot và hệ truyền động.",
+          "tipVi": "Danh từ ghép Noun + Noun rất phổ biến: servo motor, end effector, stepper motor.",
+          "vocabulary": [
+            {
+              "word": "robotic arm",
+              "ipa": "/roʊˈbɑːtɪk ɑːrm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cánh tay robot",
+              "example": "A robotic arm mimics the motion of a human arm.",
+              "exampleVi": "Cánh tay robot mô phỏng chuyển động của cánh tay người."
+            },
+            {
+              "word": "manipulator",
+              "ipa": "/məˈnɪpjuleɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tay máy",
+              "example": "Each manipulator is designed for a specific kind of task.",
+              "exampleVi": "Mỗi tay máy được thiết kế cho một loại nhiệm vụ cụ thể."
+            },
+            {
+              "word": "servo motor",
+              "ipa": "/ˈsɜːrvoʊ ˈmoʊtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ servo",
+              "example": "A servo motor can stop at an exact position.",
+              "exampleVi": "Động cơ servo có thể dừng đúng vị trí."
+            },
+            {
+              "word": "end effector",
+              "ipa": "/end ɪˈfektər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cơ cấu chấp hành cuối (tay kẹp)",
+              "example": "The end effector grips the part.",
+              "exampleVi": "Cơ cấu chấp hành cuối kẹp chi tiết."
+            },
+            {
+              "word": "stepper motor",
+              "ipa": "/ˈstepər ˈmoʊtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "động cơ bước",
+              "example": "A stepper motor moves in small, equal steps.",
+              "exampleVi": "Động cơ bước chuyển động theo các bước nhỏ bằng nhau."
+            },
+            {
+              "word": "pneumatic",
+              "ipa": "/nuːˈmætɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "thuộc khí nén",
+              "example": "A pneumatic gripper uses compressed air to close.",
+              "exampleVi": "Tay kẹp khí nén dùng khí nén để đóng lại."
+            },
+            {
+              "word": "compressor",
+              "ipa": "/kəmˈpresər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "máy nén khí",
+              "example": "The compressor supplies air to the pneumatic system.",
+              "exampleVi": "Máy nén khí cấp khí cho hệ thống khí nén."
+            },
+            {
+              "word": "kinematic model",
+              "ipa": "/ˌkɪnəˈmætɪk ˈmɑːdl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mô hình động học",
+              "example": "A kinematic model describes how the joints move.",
+              "exampleVi": "Mô hình động học mô tả cách các khớp chuyển động."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The robotic arm is controlled by servo motors.",
+              "vi": "Cánh tay robot được điều khiển bằng các động cơ servo."
+            },
+            {
+              "en": "The end effector holds the workpiece during assembly.",
+              "vi": "Cơ cấu chấp hành cuối giữ phôi trong lúc lắp ráp."
+            },
+            {
+              "en": "A pneumatic system needs a compressor to supply air.",
+              "vi": "Hệ thống khí nén cần máy nén khí để cấp khí."
+            },
+            {
+              "en": "The stepper motor rotates by a fixed angle.",
+              "vi": "Động cơ bước quay theo một góc cố định."
+            },
+            {
+              "en": "A kinematic model predicts the position of the gripper.",
+              "vi": "Mô hình động học dự đoán vị trí của tay kẹp."
+            }
+          ]
+        },
+        {
+          "title": "Robot Motion and Tasks",
+          "goal": "Mô tả phạm vi làm việc, chuyển động và các tác vụ tự động của robot.",
+          "tipVi": "Dùng need to + V cho việc cần làm: We need to test the motion range before running the operation.",
+          "vocabulary": [
+            {
+              "word": "degrees of freedom",
+              "ipa": "/dɪˈɡriːz əv ˈfriːdəm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bậc tự do",
+              "example": "A robot needs three degrees of freedom to move in space.",
+              "exampleVi": "Robot cần ba bậc tự do để di chuyển trong không gian."
+            },
+            {
+              "word": "work volume",
+              "ipa": "/wɜːrk ˈvɑːljuːm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vùng làm việc",
+              "example": "The greater the work volume, the more tasks the robot can do.",
+              "exampleVi": "Vùng làm việc càng lớn thì robot làm được càng nhiều việc."
+            },
+            {
+              "word": "trajectory planning",
+              "ipa": "/trəˈdʒektəri ˈplænɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hoạch định quỹ đạo",
+              "example": "Good trajectory planning prevents the arm from hitting obstacles.",
+              "exampleVi": "Hoạch định quỹ đạo tốt giúp cánh tay không va vào vật cản."
+            },
+            {
+              "word": "pitch",
+              "ipa": "/pɪtʃ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chuyển động ngẩng (pitch)",
+              "example": "The wrist can change its pitch to tilt the tool.",
+              "exampleVi": "Cổ tay có thể đổi góc pitch để nghiêng dụng cụ."
+            },
+            {
+              "word": "yaw",
+              "ipa": "/jɔː/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chuyển động xoay ngang (yaw)",
+              "example": "A yaw movement turns the wrist sideways.",
+              "exampleVi": "Chuyển động yaw xoay cổ tay sang một bên."
+            },
+            {
+              "word": "roll",
+              "ipa": "/roʊl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chuyển động lăn (roll)",
+              "example": "A roll movement rotates the gripper around its axis.",
+              "exampleVi": "Chuyển động roll xoay tay kẹp quanh trục của nó."
+            },
+            {
+              "word": "pick-and-place operation",
+              "ipa": "/ˌpɪk ən ˈpleɪs ˌɑːpəˈreɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thao tác gắp và đặt",
+              "example": "A pick-and-place operation moves parts from a belt to a box.",
+              "exampleVi": "Thao tác gắp và đặt chuyển chi tiết từ băng tải vào hộp."
+            },
+            {
+              "word": "material handling",
+              "ipa": "/məˈtɪriəl ˈhændlɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "vận chuyển vật liệu",
+              "example": "Robots reduce heavy labor in material handling.",
+              "exampleVi": "Robot giảm lao động nặng trong vận chuyển vật liệu."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The robot has to be calibrated before it starts work.",
+              "vi": "Robot phải được hiệu chuẩn trước khi bắt đầu làm việc."
+            },
+            {
+              "en": "We need to test the motion range of the robotic arm.",
+              "vi": "Chúng ta cần kiểm tra phạm vi chuyển động của cánh tay robot."
+            },
+            {
+              "en": "A robot with more degrees of freedom is more flexible.",
+              "vi": "Robot có nhiều bậc tự do hơn thì linh hoạt hơn."
+            },
+            {
+              "en": "The workpiece is moved by a pick-and-place operation.",
+              "vi": "Phôi được di chuyển bằng thao tác gắp và đặt."
+            },
+            {
+              "en": "Engineers need to monitor the feedback signals from sensors.",
+              "vi": "Kỹ sư cần theo dõi các tín hiệu phản hồi từ cảm biến."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Smart Automation and IoT",
+      "description": "Làm quen với tự động hóa thông minh, Internet vạn vật, dữ liệu đám mây và an ninh mạng.",
+      "lessons": [
+        {
+          "title": "Smart Systems and Devices",
+          "goal": "Giới thiệu các hệ thống thông minh và thiết bị kết nối.",
+          "tipVi": "Hiện tại đơn dùng cho chức năng, quy luật; hiện tại tiếp diễn dùng cho việc đang diễn ra: The system is monitoring the energy now.",
+          "vocabulary": [
+            {
+              "word": "smart automation",
+              "ipa": "/smɑːrt ˌɔːtəˈmeɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tự động hóa thông minh",
+              "example": "Factories use smart automation to reduce human intervention.",
+              "exampleVi": "Nhà máy dùng tự động hóa thông minh để giảm sự can thiệp của con người."
+            },
+            {
+              "word": "Industry 4.0",
+              "ipa": "/ˈɪndəstri fɔːr pɔɪnt oʊ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "Công nghiệp 4.0",
+              "example": "The concept of Industry 4.0 links machines, data and people.",
+              "exampleVi": "Khái niệm Công nghiệp 4.0 liên kết máy móc, dữ liệu và con người."
+            },
+            {
+              "word": "smart factory",
+              "ipa": "/smɑːrt ˈfæktri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhà máy thông minh",
+              "example": "A smart factory monitors its own machines.",
+              "exampleVi": "Nhà máy thông minh tự giám sát máy móc của mình."
+            },
+            {
+              "word": "smart home",
+              "ipa": "/smɑːrt hoʊm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nhà thông minh",
+              "example": "In a smart home, lights switch on by themselves.",
+              "exampleVi": "Trong nhà thông minh, đèn tự bật."
+            },
+            {
+              "word": "smart meter",
+              "ipa": "/smɑːrt ˈmiːtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "công tơ thông minh",
+              "example": "A smart meter records the electricity use of a house.",
+              "exampleVi": "Công tơ thông minh ghi lại lượng điện tiêu thụ của một ngôi nhà."
+            },
+            {
+              "word": "Internet of Things",
+              "ipa": "/ˈɪntərnet əv θɪŋz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "Internet vạn vật (IoT)",
+              "example": "The Internet of Things connects billions of devices.",
+              "exampleVi": "Internet vạn vật kết nối hàng tỷ thiết bị."
+            },
+            {
+              "word": "connected device",
+              "ipa": "/kəˈnektɪd dɪˈvaɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thiết bị kết nối",
+              "example": "Each connected device sends data to a server.",
+              "exampleVi": "Mỗi thiết bị kết nối gửi dữ liệu đến máy chủ."
+            },
+            {
+              "word": "gateway",
+              "ipa": "/ˈɡeɪtweɪ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "cổng kết nối (gateway)",
+              "example": "The gateway sends the data to the cloud.",
+              "exampleVi": "Cổng kết nối gửi dữ liệu lên đám mây."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "A smart thermostat measures the room temperature every minute.",
+              "vi": "Bộ điều nhiệt thông minh đo nhiệt độ phòng mỗi phút."
+            },
+            {
+              "en": "Smart automation combines sensors, networks and artificial intelligence.",
+              "vi": "Tự động hóa thông minh kết hợp cảm biến, mạng và trí tuệ nhân tạo."
+            },
+            {
+              "en": "The gateway forwards sensor data to the cloud.",
+              "vi": "Cổng kết nối chuyển dữ liệu cảm biến lên đám mây."
+            },
+            {
+              "en": "IoT devices exchange data with each other and with servers.",
+              "vi": "Các thiết bị IoT trao đổi dữ liệu với nhau và với máy chủ."
+            },
+            {
+              "en": "The factory is installing new IoT devices this month.",
+              "vi": "Nhà máy đang lắp đặt các thiết bị IoT mới trong tháng này."
+            }
+          ]
+        },
+        {
+          "title": "Data, Cloud and Intelligence",
+          "goal": "Nói về lưu trữ, phân tích dữ liệu và các công nghệ thông minh trong tự động hóa.",
+          "tipVi": "Dùng will cho dự đoán và phản ứng tự động; dùng be going to cho kế hoạch đã có hoặc dự đoán dựa trên bằng chứng.",
+          "vocabulary": [
+            {
+              "word": "cloud platform",
+              "ipa": "/klaʊd ˈplætfɔːrm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nền tảng đám mây",
+              "example": "Sensor data is stored on a cloud platform.",
+              "exampleVi": "Dữ liệu cảm biến được lưu trên nền tảng đám mây."
+            },
+            {
+              "word": "edge computing",
+              "ipa": "/edʒ kəmˈpjuːtɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tính toán biên",
+              "example": "With edge computing, data is processed close to the machine.",
+              "exampleVi": "Với tính toán biên, dữ liệu được xử lý gần máy."
+            },
+            {
+              "word": "data analytics",
+              "ipa": "/ˈdeɪtə ˌænəˈlɪtɪks/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phân tích dữ liệu",
+              "example": "Engineers use data analytics to find patterns in production.",
+              "exampleVi": "Kỹ sư dùng phân tích dữ liệu để tìm quy luật trong sản xuất."
+            },
+            {
+              "word": "big data",
+              "ipa": "/bɪɡ ˈdeɪtə/",
+              "partOfSpeech": "n.",
+              "meaningVi": "dữ liệu lớn",
+              "example": "Storing big data requires a lot of server space.",
+              "exampleVi": "Lưu trữ dữ liệu lớn cần nhiều dung lượng máy chủ."
+            },
+            {
+              "word": "dashboard",
+              "ipa": "/ˈdæʃbɔːrd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bảng điều khiển hiển thị",
+              "example": "Managers watch the production figures on a dashboard.",
+              "exampleVi": "Quản lý theo dõi số liệu sản xuất trên bảng điều khiển."
+            },
+            {
+              "word": "artificial intelligence",
+              "ipa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "trí tuệ nhân tạo",
+              "example": "A system with artificial intelligence can make decisions.",
+              "exampleVi": "Hệ thống có trí tuệ nhân tạo có thể tự ra quyết định."
+            },
+            {
+              "word": "machine learning",
+              "ipa": "/məˈʃiːn ˈlɜːrnɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "học máy",
+              "example": "A machine learning model learns from past data.",
+              "exampleVi": "Mô hình học máy học từ dữ liệu trong quá khứ."
+            },
+            {
+              "word": "digital twin",
+              "ipa": "/ˈdɪdʒɪtl twɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bản sao số",
+              "example": "A digital twin lets engineers test changes safely.",
+              "exampleVi": "Bản sao số cho phép kỹ sư thử các thay đổi một cách an toàn."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The system will send an alert if the pressure becomes too high.",
+              "vi": "Hệ thống sẽ gửi cảnh báo nếu áp suất quá cao."
+            },
+            {
+              "en": "We are going to connect all the machines to the cloud.",
+              "vi": "Chúng tôi sẽ nối tất cả máy lên đám mây."
+            },
+            {
+              "en": "The model is learning from new data right now.",
+              "vi": "Mô hình đang học từ dữ liệu mới ngay lúc này."
+            },
+            {
+              "en": "I think artificial intelligence will change how factories operate.",
+              "vi": "Tôi nghĩ trí tuệ nhân tạo sẽ thay đổi cách nhà máy vận hành."
+            },
+            {
+              "en": "The company is going to install 200 sensors next year.",
+              "vi": "Công ty sẽ lắp đặt 200 cảm biến vào năm sau."
+            }
+          ]
+        },
+        {
+          "title": "Monitoring and Security",
+          "goal": "Giải thích lợi ích của giám sát thời gian thực và các thách thức về an ninh mạng.",
+          "tipVi": "Chỉ nguyên nhân: because + mệnh đề, because of + danh từ. Chỉ kết quả: so, therefore.",
+          "vocabulary": [
+            {
+              "word": "real-time monitoring",
+              "ipa": "/ˈriːl taɪm ˈmɑːnɪtərɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "giám sát thời gian thực",
+              "example": "Thanks to real-time monitoring, engineers find faults quickly.",
+              "exampleVi": "Nhờ giám sát thời gian thực, kỹ sư tìm ra lỗi nhanh chóng."
+            },
+            {
+              "word": "predictive maintenance",
+              "ipa": "/prɪˈdɪktɪv ˈmeɪntənəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bảo trì dự đoán",
+              "example": "We use predictive maintenance to repair machines before they fail.",
+              "exampleVi": "Chúng tôi dùng bảo trì dự đoán để sửa máy trước khi hỏng."
+            },
+            {
+              "word": "downtime",
+              "ipa": "/ˈdaʊntaɪm/",
+              "partOfSpeech": "n.",
+              "meaningVi": "thời gian ngừng máy",
+              "example": "Unplanned downtime costs the factory a lot of money.",
+              "exampleVi": "Thời gian ngừng máy ngoài kế hoạch khiến nhà máy tốn nhiều tiền."
+            },
+            {
+              "word": "cybersecurity",
+              "ipa": "/ˈsaɪbərsɪˌkjʊrəti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "an ninh mạng",
+              "example": "Poor cybersecurity can expose a factory to attacks.",
+              "exampleVi": "An ninh mạng yếu có thể khiến nhà máy bị tấn công."
+            },
+            {
+              "word": "encryption",
+              "ipa": "/ɪnˈkrɪpʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mã hóa",
+              "example": "Strong encryption protects data sent over the network.",
+              "exampleVi": "Mã hóa mạnh bảo vệ dữ liệu gửi qua mạng."
+            },
+            {
+              "word": "firewall",
+              "ipa": "/ˈfaɪərwɔːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tường lửa",
+              "example": "A firewall blocks unauthorized access to the network.",
+              "exampleVi": "Tường lửa chặn truy cập trái phép vào mạng."
+            },
+            {
+              "word": "authentication",
+              "ipa": "/ɔːˌθentɪˈkeɪʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "xác thực",
+              "example": "Two-step authentication prevents unauthorized access.",
+              "exampleVi": "Xác thực hai bước ngăn truy cập trái phép."
+            },
+            {
+              "word": "interoperability",
+              "ipa": "/ˌɪntərˌɑːpərəˈbɪləti/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khả năng tương tác giữa các hệ thống",
+              "example": "Devices from different makers need good interoperability.",
+              "exampleVi": "Thiết bị của các hãng khác nhau cần khả năng tương tác tốt."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The production line stopped because of a network failure.",
+              "vi": "Dây chuyền sản xuất dừng do sự cố mạng."
+            },
+            {
+              "en": "The machine stopped because the sensor detected overheating.",
+              "vi": "Máy dừng vì cảm biến phát hiện quá nhiệt."
+            },
+            {
+              "en": "Since data are collected in real time, engineers can react quickly.",
+              "vi": "Vì dữ liệu được thu thập theo thời gian thực nên kỹ sư phản ứng nhanh được."
+            },
+            {
+              "en": "Downtime has fallen, so productivity has increased.",
+              "vi": "Thời gian ngừng máy đã giảm nên năng suất đã tăng."
+            },
+            {
+              "en": "Strong passwords reduce the risk of cyber attacks.",
+              "vi": "Mật khẩu mạnh làm giảm nguy cơ bị tấn công mạng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Industrial Safety",
+      "description": "Học từ vựng về mối nguy, thiết bị bảo hộ, biển báo và an toàn khi vận hành máy, thiết bị điện.",
+      "lessons": [
+        {
+          "title": "Hazards and Risks",
+          "goal": "Nhận biết và báo cáo các mối nguy, tai nạn và rủi ro trong xưởng.",
+          "tipVi": "Dùng must cho điều bắt buộc, must not cho điều cấm và should cho lời khuyên: You should report any damaged cable.",
+          "vocabulary": [
+            {
+              "word": "hazard",
+              "ipa": "/ˈhæzərd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mối nguy hiểm",
+              "example": "Slippery floors are a common hazard in workshops.",
+              "exampleVi": "Sàn trơn là mối nguy hiểm phổ biến trong xưởng."
+            },
+            {
+              "word": "risk assessment",
+              "ipa": "/rɪsk əˈsesmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đánh giá rủi ro",
+              "example": "A risk assessment must be done before any new job.",
+              "exampleVi": "Phải đánh giá rủi ro trước mọi công việc mới."
+            },
+            {
+              "word": "accident",
+              "ipa": "/ˈæksɪdənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tai nạn",
+              "example": "Every accident must be reported to the supervisor.",
+              "exampleVi": "Mọi tai nạn đều phải được báo cho người giám sát."
+            },
+            {
+              "word": "injury",
+              "ipa": "/ˈɪndʒəri/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chấn thương",
+              "example": "A cut on the hand is a typical injury in a workshop.",
+              "exampleVi": "Vết cắt ở tay là chấn thương điển hình trong xưởng."
+            },
+            {
+              "word": "near miss",
+              "ipa": "/nɪr mɪs/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự cố suýt xảy ra tai nạn",
+              "example": "A near miss is an event that almost causes an accident.",
+              "exampleVi": "Sự cố suýt xảy ra là sự việc suýt gây ra tai nạn."
+            },
+            {
+              "word": "flammable",
+              "ipa": "/ˈflæməbl/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "dễ cháy",
+              "example": "Keep flammable liquids away from heat.",
+              "exampleVi": "Giữ chất lỏng dễ cháy tránh xa nguồn nhiệt."
+            },
+            {
+              "word": "toxic",
+              "ipa": "/ˈtɑːksɪk/",
+              "partOfSpeech": "adj.",
+              "meaningVi": "độc hại",
+              "example": "Do not breathe toxic fumes from solvents.",
+              "exampleVi": "Không hít khói độc từ dung môi."
+            },
+            {
+              "word": "spill",
+              "ipa": "/spɪl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chất đổ tràn",
+              "example": "Clean up any oil spill immediately.",
+              "exampleVi": "Hãy dọn ngay mọi vết dầu đổ tràn."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "You mustn't smoke in the fuel storage room.",
+              "vi": "Bạn không được hút thuốc trong phòng chứa nhiên liệu."
+            },
+            {
+              "en": "Workers must report every accident to their supervisor.",
+              "vi": "Công nhân phải báo mọi tai nạn cho người giám sát."
+            },
+            {
+              "en": "You should clean up an oil spill immediately.",
+              "vi": "Bạn nên dọn ngay vết dầu đổ tràn."
+            },
+            {
+              "en": "A risk assessment identifies hazards before work begins.",
+              "vi": "Đánh giá rủi ro xác định các mối nguy trước khi bắt đầu làm việc."
+            },
+            {
+              "en": "Flammable and toxic materials must be stored safely.",
+              "vi": "Vật liệu dễ cháy và độc hại phải được cất giữ an toàn."
+            }
+          ]
+        },
+        {
+          "title": "Protective Equipment and Signs",
+          "goal": "Nói về đồ bảo hộ cá nhân, biển báo và lối thoát hiểm.",
+          "tipVi": "Mục đích dùng to / in order to + V: Workers wear earplugs in order to protect their hearing.",
+          "vocabulary": [
+            {
+              "word": "personal protective equipment",
+              "ipa": "/ˈpɜːrsənl prəˈtektɪv ɪˈkwɪpmənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "đồ bảo hộ cá nhân (PPE)",
+              "example": "Workers must wear personal protective equipment at all times.",
+              "exampleVi": "Công nhân phải mang đồ bảo hộ cá nhân mọi lúc."
+            },
+            {
+              "word": "safety glasses",
+              "ipa": "/ˈseɪfti ˈɡlæsɪz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "kính bảo hộ",
+              "example": "You must wear safety glasses near the grinder.",
+              "exampleVi": "Bạn phải đeo kính bảo hộ khi ở gần máy mài."
+            },
+            {
+              "word": "hard hat",
+              "ipa": "/hɑːrd hæt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "mũ bảo hiểm",
+              "example": "A hard hat protects your head from falling objects.",
+              "exampleVi": "Mũ bảo hiểm bảo vệ đầu khỏi vật rơi."
+            },
+            {
+              "word": "safety gloves",
+              "ipa": "/ˈseɪfti ɡlʌvz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "găng tay bảo hộ",
+              "example": "Use safety gloves when you handle sharp metal.",
+              "exampleVi": "Hãy dùng găng tay bảo hộ khi cầm kim loại sắc."
+            },
+            {
+              "word": "earplugs",
+              "ipa": "/ˈɪrplʌɡz/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nút bịt tai",
+              "example": "Workers wear earplugs in order to protect their hearing.",
+              "exampleVi": "Công nhân đeo nút bịt tai để bảo vệ thính giác."
+            },
+            {
+              "word": "respirator",
+              "ipa": "/ˈrespəreɪtər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khẩu trang lọc khí",
+              "example": "Wear a respirator when you spray paint.",
+              "exampleVi": "Hãy đeo khẩu trang lọc khí khi phun sơn."
+            },
+            {
+              "word": "warning sign",
+              "ipa": "/ˈwɔːrnɪŋ saɪn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "biển cảnh báo",
+              "example": "A yellow warning sign marks a possible danger.",
+              "exampleVi": "Biển cảnh báo màu vàng đánh dấu nguy hiểm có thể xảy ra."
+            },
+            {
+              "word": "emergency exit",
+              "ipa": "/ɪˈmɜːrdʒənsi ˈeksɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lối thoát hiểm",
+              "example": "Keep every emergency exit clear at all times.",
+              "exampleVi": "Luôn giữ mọi lối thoát hiểm thông thoáng."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Workers wear earplugs in order to protect their hearing.",
+              "vi": "Công nhân đeo nút bịt tai để bảo vệ thính giác."
+            },
+            {
+              "en": "You don't have to wear a helmet in the office.",
+              "vi": "Bạn không cần đội mũ bảo hiểm trong văn phòng."
+            },
+            {
+              "en": "Safety gloves protect your hands from sharp edges.",
+              "vi": "Găng tay bảo hộ bảo vệ tay khỏi các cạnh sắc."
+            },
+            {
+              "en": "A warning sign tells you about a possible danger.",
+              "vi": "Biển cảnh báo cho bạn biết về nguy hiểm có thể xảy ra."
+            },
+            {
+              "en": "Employees should know where the emergency exit is.",
+              "vi": "Nhân viên nên biết lối thoát hiểm ở đâu."
+            }
+          ]
+        },
+        {
+          "title": "Machine and Electrical Safety",
+          "goal": "Mô tả các biện pháp an toàn khi vận hành máy và làm việc với thiết bị điện.",
+          "tipVi": "Dùng to prevent / to avoid + danh từ hoặc V-ing để nêu mục đích phòng ngừa: Ground the machine to prevent electric shock.",
+          "vocabulary": [
+            {
+              "word": "machine guard",
+              "ipa": "/məˈʃiːn ɡɑːrd/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tấm chắn bảo vệ máy",
+              "example": "A machine guard stops people from touching moving parts.",
+              "exampleVi": "Tấm chắn bảo vệ ngăn người chạm vào bộ phận chuyển động."
+            },
+            {
+              "word": "emergency stop button",
+              "ipa": "/ɪˈmɜːrdʒənsi stɑːp ˈbʌtn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nút dừng khẩn cấp",
+              "example": "Press the emergency stop button if something goes wrong.",
+              "exampleVi": "Hãy nhấn nút dừng khẩn cấp nếu có sự cố."
+            },
+            {
+              "word": "fire extinguisher",
+              "ipa": "/ˈfaɪər ɪkˈstɪŋɡwɪʃər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bình chữa cháy",
+              "example": "A fire extinguisher must be easy to reach.",
+              "exampleVi": "Bình chữa cháy phải dễ lấy."
+            },
+            {
+              "word": "electric shock",
+              "ipa": "/ɪˈlektrɪk ʃɑːk/",
+              "partOfSpeech": "n.",
+              "meaningVi": "điện giật",
+              "example": "Touching a live wire can cause an electric shock.",
+              "exampleVi": "Chạm vào dây có điện có thể gây điện giật."
+            },
+            {
+              "word": "short circuit",
+              "ipa": "/ʃɔːrt ˈsɜːrkɪt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "ngắn mạch",
+              "example": "A short circuit can start a fire.",
+              "exampleVi": "Ngắn mạch có thể gây cháy."
+            },
+            {
+              "word": "circuit breaker",
+              "ipa": "/ˈsɜːrkɪt ˈbreɪkər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "át-tô-mát, cầu dao tự động",
+              "example": "The circuit breaker trips when the current is too high.",
+              "exampleVi": "Át-tô-mát nhảy khi dòng điện quá cao."
+            },
+            {
+              "word": "earthing",
+              "ipa": "/ˈɜːrθɪŋ/",
+              "partOfSpeech": "n.",
+              "meaningVi": "nối đất",
+              "example": "Good earthing sends fault current safely to the ground.",
+              "exampleVi": "Nối đất tốt dẫn dòng sự cố xuống đất an toàn."
+            },
+            {
+              "word": "lockout/tagout",
+              "ipa": "/ˈlɑːkaʊt ˈtæɡaʊt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "khóa và gắn thẻ cô lập năng lượng",
+              "example": "Follow the lockout/tagout procedure before you repair a machine.",
+              "exampleVi": "Hãy làm theo quy trình khóa và gắn thẻ trước khi sửa máy."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Switch off the machine before cleaning it.",
+              "vi": "Hãy tắt máy trước khi vệ sinh nó."
+            },
+            {
+              "en": "All guards must be in place before the machine starts.",
+              "vi": "Mọi tấm chắn phải ở đúng vị trí trước khi máy khởi động."
+            },
+            {
+              "en": "Fit a guard to the saw to avoid accidents.",
+              "vi": "Lắp tấm chắn cho máy cưa để tránh tai nạn."
+            },
+            {
+              "en": "Ground the machine to prevent electric shock.",
+              "vi": "Nối đất cho máy để ngăn điện giật."
+            },
+            {
+              "en": "The fire extinguishers have been inspected this month.",
+              "vi": "Các bình chữa cháy đã được kiểm tra trong tháng này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Equipment Maintenance",
+      "description": "Học từ vựng về các loại bảo trì, công việc bảo dưỡng, tìm lỗi và báo cáo sửa chữa.",
+      "lessons": [
+        {
+          "title": "Types of Maintenance",
+          "goal": "Phân biệt các loại bảo trì và lập kế hoạch kiểm tra thiết bị.",
+          "tipVi": "Thì hiện tại hoàn thành have/has + V3 dùng để báo cáo việc đã xong còn liên quan hiện tại: The filter has been replaced.",
+          "vocabulary": [
+            {
+              "word": "preventive maintenance",
+              "ipa": "/prɪˈventɪv ˈmeɪntənəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bảo trì phòng ngừa",
+              "example": "We carry out preventive maintenance every three months.",
+              "exampleVi": "Chúng tôi thực hiện bảo trì phòng ngừa mỗi ba tháng."
+            },
+            {
+              "word": "corrective maintenance",
+              "ipa": "/kəˈrektɪv ˈmeɪntənəns/",
+              "partOfSpeech": "n.",
+              "meaningVi": "bảo trì sửa chữa",
+              "example": "The team does corrective maintenance after a failure.",
+              "exampleVi": "Nhóm thực hiện bảo trì sửa chữa sau khi có hư hỏng."
+            },
+            {
+              "word": "breakdown",
+              "ipa": "/ˈbreɪkdaʊn/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự cố hỏng máy",
+              "example": "A sudden breakdown can stop the whole line.",
+              "exampleVi": "Sự cố hỏng máy đột ngột có thể làm dừng cả dây chuyền."
+            },
+            {
+              "word": "inspection",
+              "ipa": "/ɪnˈspekʃən/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự kiểm tra",
+              "example": "A daily inspection helps find small problems early.",
+              "exampleVi": "Kiểm tra hằng ngày giúp phát hiện sớm các vấn đề nhỏ."
+            },
+            {
+              "word": "maintenance schedule",
+              "ipa": "/ˈmeɪntənəns ˈskedʒuːl/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lịch bảo trì",
+              "example": "The maintenance schedule lists every task and its date.",
+              "exampleVi": "Lịch bảo trì liệt kê mọi công việc và ngày thực hiện."
+            },
+            {
+              "word": "checklist",
+              "ipa": "/ˈtʃeklɪst/",
+              "partOfSpeech": "n.",
+              "meaningVi": "danh sách kiểm tra",
+              "example": "Use a checklist so that no step is forgotten.",
+              "exampleVi": "Hãy dùng danh sách kiểm tra để không bỏ sót bước nào."
+            },
+            {
+              "word": "service life",
+              "ipa": "/ˈsɜːrvɪs laɪf/",
+              "partOfSpeech": "n.",
+              "meaningVi": "tuổi thọ sử dụng",
+              "example": "Good care extends the service life of the pump.",
+              "exampleVi": "Chăm sóc tốt kéo dài tuổi thọ của máy bơm."
+            },
+            {
+              "word": "spare part",
+              "ipa": "/sper pɑːrt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "phụ tùng thay thế",
+              "example": "Keep a spare part for each critical machine.",
+              "exampleVi": "Hãy giữ một phụ tùng thay thế cho mỗi máy quan trọng."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "The technician has replaced the filter, so the machine works well.",
+              "vi": "Kỹ thuật viên đã thay bộ lọc nên máy chạy tốt."
+            },
+            {
+              "en": "We haven't inspected the conveyor yet.",
+              "vi": "Chúng tôi chưa kiểm tra băng tải."
+            },
+            {
+              "en": "The pump has been running for three hours.",
+              "vi": "Máy bơm đã chạy được ba giờ."
+            },
+            {
+              "en": "All spare parts have been checked.",
+              "vi": "Tất cả phụ tùng thay thế đã được kiểm tra."
+            },
+            {
+              "en": "Preventive maintenance reduces breakdowns and extends service life.",
+              "vi": "Bảo trì phòng ngừa giảm sự cố hỏng máy và kéo dài tuổi thọ."
+            }
+          ]
+        },
+        {
+          "title": "Maintenance Tasks",
+          "goal": "Dùng động từ chỉ các thao tác bảo dưỡng như bôi trơn, điều chỉnh và thay thế.",
+          "tipVi": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu: Tighten the nuts after you adjust the belt.",
+          "vocabulary": [
+            {
+              "word": "lubricate",
+              "ipa": "/ˈluːbrɪkeɪt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "bôi trơn",
+              "example": "You need to lubricate the bearings every week.",
+              "exampleVi": "Bạn cần bôi trơn các ổ trục mỗi tuần."
+            },
+            {
+              "word": "lubricant",
+              "ipa": "/ˈluːbrɪkənt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "chất bôi trơn",
+              "example": "Choose a lubricant suitable for high temperatures.",
+              "exampleVi": "Hãy chọn chất bôi trơn phù hợp với nhiệt độ cao."
+            },
+            {
+              "word": "adjust",
+              "ipa": "/əˈdʒʌst/",
+              "partOfSpeech": "v.",
+              "meaningVi": "điều chỉnh",
+              "example": "Technicians adjust the belt tension regularly.",
+              "exampleVi": "Kỹ thuật viên điều chỉnh độ căng dây đai thường xuyên."
+            },
+            {
+              "word": "replace",
+              "ipa": "/rɪˈpleɪs/",
+              "partOfSpeech": "v.",
+              "meaningVi": "thay thế",
+              "example": "Always replace a worn filter immediately.",
+              "exampleVi": "Luôn thay ngay bộ lọc đã mòn."
+            },
+            {
+              "word": "tighten",
+              "ipa": "/ˈtaɪtn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "siết chặt",
+              "example": "Use a wrench to tighten the loose bolt.",
+              "exampleVi": "Dùng cờ lê để siết chặt bu lông bị lỏng."
+            },
+            {
+              "word": "loosen",
+              "ipa": "/ˈluːsn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "nới lỏng",
+              "example": "First loosen the screws, then remove the cover.",
+              "exampleVi": "Trước tiên nới lỏng các vít rồi tháo nắp."
+            },
+            {
+              "word": "clean",
+              "ipa": "/kliːn/",
+              "partOfSpeech": "v.",
+              "meaningVi": "vệ sinh, làm sạch",
+              "example": "Always clean the machine when it is switched off.",
+              "exampleVi": "Luôn vệ sinh máy khi đã tắt."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Lubricate the bearings to reduce friction.",
+              "vi": "Hãy bôi trơn ổ trục để giảm ma sát."
+            },
+            {
+              "en": "Loosen the bolts, then replace the damaged part.",
+              "vi": "Nới lỏng các bu lông rồi thay chi tiết hỏng."
+            },
+            {
+              "en": "Tighten the nuts after you adjust the belt.",
+              "vi": "Siết các đai ốc sau khi bạn điều chỉnh dây đai."
+            },
+            {
+              "en": "Wash your hands after you handle the lubricant.",
+              "vi": "Hãy rửa tay sau khi cầm chất bôi trơn."
+            },
+            {
+              "en": "A technician has just cleaned the filter.",
+              "vi": "Một kỹ thuật viên vừa vệ sinh bộ lọc."
+            }
+          ]
+        },
+        {
+          "title": "Fault Finding and Reporting",
+          "goal": "Tìm nguyên nhân hỏng hóc, sửa chữa và ghi báo cáo bảo trì.",
+          "tipVi": "Dùng so that / to + V để nêu mục đích của công việc: Write a report so that the next shift knows what was done.",
+          "vocabulary": [
+            {
+              "word": "wear and tear",
+              "ipa": "/wer ən ter/",
+              "partOfSpeech": "n.",
+              "meaningVi": "sự hao mòn thông thường",
+              "example": "Normal wear and tear slowly damages moving parts.",
+              "exampleVi": "Hao mòn thông thường làm hỏng dần các bộ phận chuyển động."
+            },
+            {
+              "word": "fault",
+              "ipa": "/fɔːlt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "lỗi, hư hỏng",
+              "example": "The sensor shows a fault in the motor circuit.",
+              "exampleVi": "Cảm biến báo một lỗi trong mạch động cơ."
+            },
+            {
+              "word": "troubleshoot",
+              "ipa": "/ˈtrʌblʃuːt/",
+              "partOfSpeech": "v.",
+              "meaningVi": "chẩn đoán và xử lý sự cố",
+              "example": "Engineers troubleshoot the problem step by step.",
+              "exampleVi": "Kỹ sư chẩn đoán sự cố từng bước một."
+            },
+            {
+              "word": "repair",
+              "ipa": "/rɪˈper/",
+              "partOfSpeech": "v.",
+              "meaningVi": "sửa chữa",
+              "example": "A technician can repair a damaged cable in an hour.",
+              "exampleVi": "Kỹ thuật viên có thể sửa dây cáp hỏng trong một giờ."
+            },
+            {
+              "word": "procedure",
+              "ipa": "/prəˈsiːdʒər/",
+              "partOfSpeech": "n.",
+              "meaningVi": "quy trình",
+              "example": "Follow the safety procedure for every job.",
+              "exampleVi": "Hãy làm theo quy trình an toàn cho mọi công việc."
+            },
+            {
+              "word": "report",
+              "ipa": "/rɪˈpɔːrt/",
+              "partOfSpeech": "n.",
+              "meaningVi": "báo cáo",
+              "example": "Write a report after you finish the job.",
+              "exampleVi": "Hãy viết báo cáo sau khi hoàn thành công việc."
+            },
+            {
+              "word": "efficiency",
+              "ipa": "/ɪˈfɪʃənsi/",
+              "partOfSpeech": "n.",
+              "meaningVi": "hiệu suất",
+              "example": "Regular maintenance improves the efficiency of the machine.",
+              "exampleVi": "Bảo trì thường xuyên nâng cao hiệu suất của máy."
+            }
+          ],
+          "sentences": [
+            {
+              "en": "Report any damaged cable to your supervisor.",
+              "vi": "Hãy báo cáp bị hỏng cho người giám sát."
+            },
+            {
+              "en": "The fault has been repaired and the line is running.",
+              "vi": "Lỗi đã được sửa và dây chuyền đang chạy."
+            },
+            {
+              "en": "Engineers troubleshoot a problem before they repair it.",
+              "vi": "Kỹ sư chẩn đoán sự cố trước khi sửa."
+            },
+            {
+              "en": "You should write a report after every repair.",
+              "vi": "Bạn nên viết báo cáo sau mỗi lần sửa chữa."
+            },
+            {
+              "en": "Wear and tear is the main cause of breakdowns.",
+              "vi": "Hao mòn là nguyên nhân chính gây ra các sự cố hỏng máy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
